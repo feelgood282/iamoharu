@@ -239,6 +239,7 @@
 | 2026-12-04 09:00 예약 | 반주 · 피아노 × AI | PDF 악보 편집하는 법 2편: 덜 고치는 변환 5단계·꼭 다시 볼 곳 5가지·변환한 악보 저작권 (뮤즈스코어) | sheet-music-omr | https://blog.naver.com/iamoharu/224496140244 |
 | 2026-12-05 09:00 예약 | AI 시대의 창작과 교육 | AI 저작권 등록 2편: 미국·중국은 어떻게 볼까? 창작자가 지금부터 남길 작업 기록 4단계와 등록 전 체크리스트 | ai-copyright-registration | https://blog.naver.com/iamoharu/224496150318 |
 | 2026-12-07 09:00 예약 | AI 뉴스 브리핑 | 이번 주 AI 소식 5가지 (12월 첫째 주): 정부 무료 AI '모두의 AI' 12월 15일 출시·제미나이 4 라이브·챗GPT 음성 12월 11일 종료 | ai-news-2026-12-1 | https://blog.naver.com/iamoharu/224504631165 |
+| 2026-12-08 09:00 예약 | AI 활용 노하우 | 12월 11일 챗GPT 변경 1편: 고급·표준 음성 종료와 맞춤 GPT 종료, 바뀌는 것 2가지와 그 전에 해 둘 일 4가지 | chatgpt-dec-11-changes | https://blog.naver.com/iamoharu/224504637844 |
 
 ## 유튜브 쇼츠 연결 (2026-11-05)
 - 오하루 채널(@오하루-oharu, 이름 "오하루 OHARU")에 소개 쇼츠 게시: https://youtube.com/shorts/lJ_KEitS7B0 ("30초로 보는 작곡가 오하루 OHARU")
