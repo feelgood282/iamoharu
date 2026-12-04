@@ -24,14 +24,17 @@
 - iamoharu.com: 사용자가 카페24에서 구매(아이디 shana282, 2년 등록, 39,950원). Netlify 대표 주소(Primary), www는 자동 이동, iamoharu.netlify.app도 새 주소로 넘어감
 - 카페24 DNS: A 레코드 iamoharu.com → 75.2.60.5, CNAME www → iamoharu.netlify.app. SSL은 Netlify Let's Encrypt 자동(카페24 인증서 사지 않음)
 - 같은 날 모든 페이지·sitemap·robots·llms의 주소를 iamoharu.com으로 교체해 배포. redesign-preview 브랜치 파일은 아직 예전 주소라 실제 반영 때 함께 바꿀 것
-- 서치콘솔·네이버 서치어드바이저·네이버 애널리틱스·GA 스트림·위키데이터 공식 웹사이트는 새 주소로 등록/수정 필요(진행 상황은 아래 현재 상태에 기록)
+- 2026-12-04 완료: 구글 서치콘솔 URL 접두어 속성 https://iamoharu.com/ 추가(HTML 파일+GA로 자동 확인), sitemap.xml 제출 성공(페이지 33개). 예전 netlify.app 속성은 지우지 않고 둠
+- 2026-12-04 완료: 네이버 서치어드바이저(블로그 iamoharu 아이디) https://iamoharu.com 등록·HTML 태그 소유확인(e860949e…, 이 태그 넣느라 같은 날 2번째 배포)·사이트맵 제출·첫 화면 수집 요청
+- 2026-12-04 완료: 네이버 애널리틱스 사이트 URL을 https://iamoharu.com으로 수정(발급 ID be82a2662495d8 그대로, 코드 수정 없음), GA 스트림 "홈페이지" URL을 iamoharu.com으로 수정(측정 ID 그대로)
+- 남은 일: 위키데이터 Q142024758 공식 웹사이트(P856) 주소 수정, 유튜브 채널·네이버 인물정보 등 외부에 적힌 홈페이지 주소 교체. 앞으로 새 노트 수집 요청·사이트맵 제출은 iamoharu.com 속성에서
 
 ## 방문자 통계 (2026-11-02 설치)
 - Google Analytics 4 측정 ID G-MVBF937WLR (속성 iamoharu, 스트림 "홈페이지", 계정 feelgood282). 모든 페이지 머리말에 `<!--ga:start-->…<!--ga:end-->` 블록이 있음
 - PageSpeed 100 유지를 위해 gtag.js는 페이지 load 뒤 유휴 시간에 불러옴(바로 나가는 방문은 일부 안 잡힐 수 있음)
 - 새 노트 HTML은 기존 노트의 ga 블록을 그대로 복사해 둘 것
 - 네이버 애널리틱스 발급ID be82a2662495d8 (네이버 아이디 oharu282, 사이트명 "오하루 홈페이지", 2026-11-02 등록). ga 블록 바로 아래 `<!--naver:start-->…<!--naver:end-->` 블록, 같은 방식으로 load 뒤 지연 로드. 새 노트에도 두 블록 모두 복사
-- 2027년 1월 도메인 변경 계획 있음: 그때 GA 스트림 주소 수정, 네이버 애널리틱스에 새 주소 사이트 추가 등록
+- 도메인 변경은 2027년 1월 계획에서 앞당겨 2026-12-04에 완료(위 '도메인' 참고)
 
 ## 파일 구조
 - index.html: 메인. 노트 카드는 스크립트의 NOTES 배열에서 그려짐. #noteList 안의 정적 마크업(크롤러용)은 `node tools/build_notes.js`로 자동 생성(손으로 쓰지 않음)
