@@ -493,3 +493,7 @@ h2.kp,.kp{word-break:keep-all}
 .mini-vid{max-width:300px;margin:0 auto}.mini-vid video{border-radius:150px 150px 14px 14px}
 .mini-vid{max-width:320px}.mini-vid figcaption{font-size:12.5px;white-space:nowrap;margin-top:24px}.mini-vid figcaption b{font-size:16px}
 @media (min-width:901px){.bio{grid-template-columns:minmax(0,1fr) 230px}}.mini-vid{width:100%}.mini-vid figcaption{white-space:normal;font-size:12px;word-break:keep-all;line-height:1.7}
+/* 헤어·메이크업 제목: 휴대폰에서 "헤어 · 메이크업 강의 / 현장 · 심사" 두 줄 (2026-12-04 사용자 요청) */
+.hm-h .nw{white-space:nowrap}
+.hm-h .mbr{display:none}
+@media (max-width:760px){.hm-h .dt{display:none}.hm-h .mbr{display:inline}}
