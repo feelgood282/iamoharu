@@ -39,9 +39,12 @@
 - 도메인 변경은 2027년 1월 계획에서 앞당겨 2026-12-04에 완료(위 '도메인' 참고)
 
 ## 파일 구조
-- index.html: 메인. 노트 카드는 스크립트의 NOTES 배열에서 그려짐. #noteList 안의 정적 마크업(크롤러용)은 `node tools/build_notes.js`로 자동 생성(손으로 쓰지 않음)
-- 노트 목록 화면(2026-10-26 사용자 요청): 전체 탭 = 분야마다 최신 노트 1편씩 6장(카드에 "지난 노트 N편" 버튼) + 그 아래 "지난 노트" 제목 목록(분야·제목·날짜, 6줄 넘으면 "더 보기"), 분야 탭 = 최신 노트 크게 + 그 분야 지난 노트 제목 목록(네이버 블로그 글 목록처럼 제목이 보이게, 2026-10-26 사용자 요청). 같은 제목이 반복되는 노트(AI 뉴스)는 NOTES에 sub:"10월 셋째 주"처럼 넣으면 목록에 괄호로 붙음. 날짜(date) 기준 정렬이라 NOTES 순서가 틀려도 최신이 위로 감. 고른 탭은 sessionStorage에 기억(노트 읽고 돌아와도 유지)
-- oharu.html: 작곡가 오하루 아티스트 프로필(2026-11-04 추가, 구글에서 "오하루" 단독 검색 노출용). Person @id는 https://iamoharu.netlify.app/#oharu로 index.html과 같게 유지. 새 음원을 내면 이 페이지 표·JSON-LD MusicAlbum과 index.html 작품 목록을 함께 고칠 것
+- 2026-12-04 새 디자인으로 교체(사용자가 시안 확정): index.html(홈), about.html(소개·경력), classes.html(강의), works.html(작품·경력), notes.html(노트 전체 목록·분야 필터), contact.html(문의 양식). 공통 스타일 css/site.css·css/pages.css(링크에 ?v=해시). 시안 원본·작업 스크립트는 redesign-preview 브랜치 redesign/ 폴더
+- 새 디자인 글꼴(사용자가 고른 것, 바꾸지 말 것): 제목 고운바탕(Gowun Batang), 영문 Cormorant Garamond·Pinyon Script, 홈 사진 문구 Hi Melody, 본문은 기기 기본 글꼴. fonts/에 자체 호스팅, 페이지 머리말 `<!--fonts2:start-->…<!--fonts2:end-->` 블록을 tools/build_fonts.py가 자동 갱신. 노트 페이지·oharu.html·thanks.html은 예전 글꼴 블록(fonts:) 그대로
+- 노트 목록 데이터는 data/notes.json 한 곳(cats, notes[cat·title·desc·sub·date·url·img·alt]). 새 노트는 notes 배열 맨 위에 추가하고 `python3 tools/build_notes.py` 실행 → index.html 분야별 최신 6장(<!--notes:home-->), notes.html 필터 칩·카드·전체 목록·편수 자동 갱신. 손으로 고치지 않음. (예전 index.html NOTES 배열·build_notes.js는 2026-12-04 폐기)
+- 홈 메뉴: 소개 about.html, 강의 #classes-home(다른 페이지에선 classes.html), 작품·경력 /#works-home, 노트 notes.html, 문의 contact.html
+- (2026-10-26~12-03 예전 메인 기준 기록) 노트 목록 화면(2026-10-26 사용자 요청): 전체 탭 = 분야마다 최신 노트 1편씩 6장(카드에 "지난 노트 N편" 버튼) + 그 아래 "지난 노트" 제목 목록(분야·제목·날짜, 6줄 넘으면 "더 보기"), 분야 탭 = 최신 노트 크게 + 그 분야 지난 노트 제목 목록(네이버 블로그 글 목록처럼 제목이 보이게, 2026-10-26 사용자 요청). 같은 제목이 반복되는 노트(AI 뉴스)는 NOTES에 sub:"10월 셋째 주"처럼 넣으면 목록에 괄호로 붙음. 날짜(date) 기준 정렬이라 NOTES 순서가 틀려도 최신이 위로 감. 고른 탭은 sessionStorage에 기억(노트 읽고 돌아와도 유지)
+- oharu.html: 작곡가 오하루 아티스트 프로필(2026-11-04 추가, 구글에서 "오하루" 단독 검색 노출용). Person @id는 https://iamoharu.com/#oharu로 index.html과 같게 유지. 새 음원을 내면 이 페이지 표·JSON-LD MusicAlbum과 index.html 작품 목록을 함께 고칠 것
 - notes/<slug>.html: 노트 페이지 (suno-lyrics.html 형식을 그대로 따름)
 - img/og-<slug>.png: 1200×630 공유 미리보기 이미지
 - sitemap.xml, robots.txt
@@ -72,7 +75,7 @@
 1. 자료 조사와 출처 확인
 2. notes/<slug>.html 작성: 핵심 요약 3줄, 본문, 체크리스트, 참고 자료, 작성자 상자 (대표 이미지용 챗GPT 프롬프트도 사용자에게 전달)
 3. img/og-<slug>.png 제작
-4. index.html NOTES 배열 맨 위에 추가한 뒤 `node tools/build_notes.js` 실행(정적 마크업 자동 갱신). 같은 분야의 이전 노트는 자동으로 '지난 노트' 목록으로 내려감
+4. data/notes.json의 notes 배열 맨 위에 추가한 뒤 `python3 tools/build_notes.py` 실행(홈 6장·노트 목록 자동 갱신). 같은 분야의 이전 노트는 자동으로 목록에만 남음. 노트 HTML 작성자 상자·머리 메뉴 링크는 ../about.html, ../classes.html, ../contact.html, ../notes.html
 5. sitemap.xml과 llms.txt에 주소 추가
 6. SEO 점검: title 30자 안팎, description 80~120자, H1 1개, H2 3~6개, 이미지 alt, 내부 링크, 모바일 가로 스크롤 없음
 7. 글꼴 다시 빌드: `python3 tools/build_fonts.py` (새 제목 글자가 제목 글꼴에 들어가도록. 안 하면 새 글자만 기본 글꼴로 보임). 새 노트 HTML은 기존 노트의 `<!--fonts:start-->…<!--fonts:end-->` 블록을 그대로 복사해 두면 스크립트가 자동 갱신
@@ -113,9 +116,9 @@
 - 큰 이미지·외부 스크립트를 새로 넣을 때도 첫 화면 속도를 먼저 생각할 것(첫 화면 이미지는 width/height 지정, 아래쪽은 loading="lazy")
 
 ## 문의하기
-- index.html 하단 #contact에 Netlify Forms 문의 양식(form name="contact"). 이메일 주소는 화면에 노출하지 않음
+- contact.html에 Netlify Forms 문의 양식(form name="contact", 2026-12-04부터. 그 전엔 index.html #contact). 이메일 주소는 화면에 노출하지 않음. 홈 하단 #contact는 문의 페이지로 가는 띠
 - 접수 후 /thanks(thanks.html, noindex)로 이동. 알림 메일 수신 주소는 Netlify 화면에서 사용자가 설정
-- 모든 노트 작성자 상자 첫 버튼은 "강의 · 레슨 문의하기"(../#contact)
+- 모든 노트 작성자 상자 첫 버튼은 "강의 · 레슨 문의하기"(../contact.html)
 - 연락처(전화번호 등) 개인 정보는 넣지 않음
 
 ## 현재 상태 (2026-10-26 기준)

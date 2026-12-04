@@ -33,6 +33,21 @@ FONTS = [
 # 첫 화면에 바로 필요한 폰트만 미리 불러온다
 PRELOAD = ["gowun-dodum-400"]
 
+# 2026-12-04 새 디자인(index·about·classes·works·notes·contact) 글꼴. <!--fonts2:start--> 블록이 있는 페이지에만 넣는다.
+# 시안에서 사용자가 고른 글꼴 그대로(바꾸지 말 것): 제목 고운바탕, 영문 Cormorant Garamond·Pinyon Script, 사진 문구 Hi Melody
+FONTS2 = [
+    ("gowun-batang-400", "gowun-batang", "400Regular/GowunBatang_400Regular.ttf", "Gowun Batang", 400),
+    ("gowun-batang-700", "gowun-batang", "700Bold/GowunBatang_700Bold.ttf", "Gowun Batang", 700),
+    ("cormorant-garamond-400", "cormorant-garamond", "400Regular/CormorantGaramond_400Regular.ttf", "Cormorant Garamond", 400),
+    ("cormorant-garamond-500", "cormorant-garamond", "500Medium/CormorantGaramond_500Medium.ttf", "Cormorant Garamond", 500),
+    ("cormorant-garamond-600", "cormorant-garamond", "600SemiBold/CormorantGaramond_600SemiBold.ttf", "Cormorant Garamond", 600),
+    ("pinyon-script-400", "pinyon-script", "400Regular/PinyonScript_400Regular.ttf", "Pinyon Script", 400),
+    ("nanum-brush-script-400", "nanum-brush-script", "400Regular/NanumBrushScript_400Regular.ttf", "Nanum Brush Script", 400),
+    ("hi-melody-400", "hi-melody", "400Regular/HiMelody_400Regular.ttf", "Hi Melody", 400),
+]
+PRELOAD2 = ["gowun-batang-400"]
+START2, END2 = "<!--fonts2:start-->", "<!--fonts2:end-->"
+
 START, END = "<!--fonts:start-->", "<!--fonts:end-->"
 GOOGLE_BLOCK = re.compile(
     r'<link rel="preconnect" href="https://fonts\.googleapis\.com">\s*'
@@ -107,7 +122,7 @@ def collect_rendered_chars(family):
 
 
 def fetch_sources(tmp):
-    pkgs = sorted({f"@expo-google-fonts/{p}" for _, p, _, _, _ in FONTS})
+    pkgs = sorted({f"@expo-google-fonts/{p}" for _, p, _, _, _ in FONTS + FONTS2})
     subprocess.run(["npm", "i", "--silent", "--prefix", tmp, *pkgs], check=True)
     return os.path.join(tmp, "node_modules", "@expo-google-fonts")
 
@@ -117,7 +132,7 @@ def build(chars):
     with tempfile.TemporaryDirectory() as tmp:
         src = fetch_sources(tmp)
         rendered = {}
-        for name, pkg, path, fam, _ in FONTS:
+        for name, pkg, path, fam, _ in FONTS + FONTS2:
             out = os.path.join(FONT_DIR, name + ".woff2")
             if fam not in rendered:
                 rendered[fam] = collect_rendered_chars(fam) or chars
@@ -132,24 +147,24 @@ def build(chars):
             print(f"{name}.woff2  {os.path.getsize(out)/1024:.0f} KB")
 
 
-def version():
+def version(fonts=FONTS):
     h = hashlib.sha1()
-    for name, *_ in FONTS:
+    for name, *_ in fonts:
         h.update(open(os.path.join(FONT_DIR, name + ".woff2"), "rb").read())
     return h.hexdigest()[:8]
 
 
-def font_block(ver):
-    lines = [START]
-    for name in PRELOAD:
+def font_block(ver, fonts=FONTS, preload=PRELOAD, start=START, end=END):
+    lines = [start]
+    for name in preload:
         lines.append(f'<link rel="preload" href="/fonts/{name}.woff2?v={ver}" as="font" type="font/woff2" crossorigin>')
     faces = "".join(
         f'@font-face{{font-family:"{fam}";font-style:normal;font-weight:{w};font-display:swap;'
         f'src:url(/fonts/{name}.woff2?v={ver}) format("woff2")}}'
-        for name, _, _, fam, w in FONTS
+        for name, _, _, fam, w in fonts
     )
     lines.append(f"<style>{faces}</style>")
-    lines.append(END)
+    lines.append(end)
     return "\n".join(lines) + "\n"
 
 
@@ -157,13 +172,18 @@ BODY_OLD = '--body:"Noto Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo",
 BODY_NEW = '--body:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,-apple-system,sans-serif;'
 
 
-def patch_html(ver):
+def patch_html(ver, ver2):
     block = font_block(ver)
+    block2 = font_block(ver2, FONTS2, PRELOAD2, START2, END2)
     for f in html_files():
         t = open(f, encoding="utf-8").read()
         orig = t
+        if START2 in t:
+            t = re.sub(re.escape(START2) + r".*?" + re.escape(END2) + r"\n?", lambda m: block2, t, flags=re.S)
         t = t.replace(BODY_OLD, BODY_NEW)
-        if START in t:
+        if START2 in orig:
+            pass
+        elif START in t:
             t = re.sub(re.escape(START) + r".*?" + re.escape(END) + r"\n?", lambda m: block, t, flags=re.S)
         elif GOOGLE_CSS.search(t):
             t = GOOGLE_BLOCK.sub("", t)
@@ -179,4 +199,4 @@ if __name__ == "__main__":
     chars = collect_chars()
     print(f"글자 수: {len(chars)}")
     build(chars)
-    patch_html(version())
+    patch_html(version(), version(FONTS2))

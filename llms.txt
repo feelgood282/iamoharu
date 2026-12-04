@@ -7,7 +7,11 @@
 ## 소개
 - [홈페이지](https://iamoharu.com/): 경력, 강의, 작품(OHARU 음원, clickply), 소개
 - [작곡가 오하루 프로필](https://iamoharu.com/oharu.html): 활동명 오하루(OHARU), 본명 이수연, 작곡가·음악 프로듀서, 2025년 「너는 별이야」 데뷔, 음반 목록
-- [강의 · 레슨 문의](https://iamoharu.com/#contact): 문의 양식
+- [OHARU 소개 · 경력](https://iamoharu.com/about.html): 학력, 미용·음악 경력, 자격증
+- [강의 · 레슨](https://iamoharu.com/classes.html): AI 음악·영상 강의 6과정, 피아노·반주법 레슨, 헤어·메이크업 연출법 강의
+- [작품 · 경력](https://iamoharu.com/works.html): OHARU 음원, clickply 앨범, 유튜브 채널, 음반 디자인, 헤어·메이크업 경력
+- [결 고운 하루 노트 전체 목록](https://iamoharu.com/notes.html): 6개 분야 노트 목록
+- [강의 · 레슨 문의](https://iamoharu.com/contact.html): 문의 양식
 
 ## 작곡가 오하루 (OHARU)
 - 활동명 오하루(OHARU), 본명 이수연. 1980년 서울 출생. 작곡가, 음악 프로듀서, 피아니스트
