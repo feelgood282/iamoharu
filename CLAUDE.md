@@ -226,7 +226,7 @@
 | 2026-11-28 09:00 예약 | AI 시대의 창작과 교육 | AI로 만든 노래·그림 저작권 등록 1편: 정부 "등록할 때 AI 사용 밝혀야" 추진, 지금 등록되는 것과 안 되는 것 | ai-copyright-registration | https://blog.naver.com/iamoharu/224487406088 |
 | 2026-11-30 09:00 예약 | AI 뉴스 브리핑 | 이번 주 AI 소식 5가지 (11월 넷째 주): 챗GPT 사용량 통합·제미나이 학습 끄기·클로드 앱 설치·네이버 AI 에이전트 | ai-news-2026-11-4 | https://blog.naver.com/iamoharu/224496000665 |
 | 2026-12-01 09:00 예약 | AI 활용 노하우 | 제미나이 태스크 2편: 한국에서 맡길 만한 일·미국 먼저인 기능·결제와 개인정보 확인 4가지 | gemini-tasks-free | https://blog.naver.com/iamoharu/224496049738 |
-| 2026-12-02 09:00 예약 | AI 음악 만들기 | 수노(Suno) Visuals 2편: 노래 크레딧과 따로 드는 Visuals 크레딧·저작권 필터 5가지·유튜브 올리기 전 체크 | suno-visuals | https://blog.naver.com/iamoharu/224496072796 |
+| 2026-12-02 09:00 예약 | AI 음악 만들기 | 수노(Suno) Visuals 2편: 노래 크레딧과 따로 드는 Visuals 크레딧·저작권 필터 5가지·유튜브 올리기 전 체크 (12/4 수정: 마지막 사진이 1편 썸네일 원본 구도로 잘못 들어가 있어 메모지에 체크하는 새 사진으로 교체, Aside로 수정 발행) | suno-visuals | https://blog.naver.com/iamoharu/224496072796 |
 | 2026-12-03 09:00 예약 | 뷰티 × AI | AI 피부 분석 앱 2편: 의료기기일까 관리 앱일까? 식약처 기준·얼굴 사진 개인정보 확인·잘 쓰는 법 4가지 | ai-skin-analysis | https://blog.naver.com/iamoharu/224496091908 |
 | 2026-12-04 09:00 예약 | 반주 · 피아노 × AI | PDF 악보 편집하는 법 2편: 덜 고치는 변환 5단계·꼭 다시 볼 곳 5가지·변환한 악보 저작권 (뮤즈스코어) | sheet-music-omr | https://blog.naver.com/iamoharu/224496140244 |
 | 2026-12-05 09:00 예약 | AI 시대의 창작과 교육 | AI 저작권 등록 2편: 미국·중국은 어떻게 볼까? 창작자가 지금부터 남길 작업 기록 4단계와 등록 전 체크리스트 | ai-copyright-registration | https://blog.naver.com/iamoharu/224496150318 |
