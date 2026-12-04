@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>12월 11일 챗GPT 변경, 음성과 맞춤 GPT 정리</title>
+<meta name="description" content="2026년 12월 11일 챗GPT 고급·표준 음성이 끝나고 GPT-Live로 모이며, 맞춤 GPT도 같은 날 멈춥니다. 요금제별 음성 사용 시간과 GPT를 플러그인으로 옮기는 법 정리.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="12월 11일 챗GPT 변경: 음성 GPT-Live, 맞춤 GPT 종료">
+<meta property="og:description" content="고급·표준 음성 종료와 GPT-Live 쓰는 법, 맞춤 GPT를 플러그인으로 옮기기 전 확인할 것. 결 고운 하루 노트 · OHARU 이수연">
+<meta property="og:image" content="https://iamoharu.com/img/og-chatgpt-dec-11-changes.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="12월 11일 챗GPT 변경: 음성 GPT-Live, 맞춤 GPT 종료, 결 고운 하루 노트 표지">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:site_name" content="결 고운 하루 · OHARU">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://iamoharu.com/notes/chatgpt-dec-11-changes.html">
+<link rel="canonical" href="https://iamoharu.com/notes/chatgpt-dec-11-changes.html">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/img/icon-192.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<!--fonts:start-->
+<link rel="preload" href="/fonts/gowun-dodum-400.woff2?v=24eb9f6d" as="font" type="font/woff2" crossorigin>
+<style>@font-face{font-family:"Gowun Dodum";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/gowun-dodum-400.woff2?v=24eb9f6d) format("woff2")}@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/ibm-plex-mono-400.woff2?v=24eb9f6d) format("woff2")}@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/ibm-plex-mono-500.woff2?v=24eb9f6d) format("woff2")}</style>
+<!--fonts:end-->
+<script type="application/ld+json">
+[{"@context": "https://schema.org", "@type": "Article", "headline": "12월 11일 챗GPT가 바뀐다, 음성은 GPT-Live로 맞춤 GPT는 플러그인으로", "datePublished": "2026-12-07", "dateModified": "2026-12-07", "inLanguage": "ko", "image": ["https://iamoharu.com/img/note-chatgpt-dec-11-changes.webp", "https://iamoharu.com/img/og-chatgpt-dec-11-changes.png"], "author": {"@type": "Person", "name": "이수연", "alternateName": "OHARU", "url": "https://iamoharu.com/"}, "mainEntityOfPage": "https://iamoharu.com/notes/chatgpt-dec-11-changes.html"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "12월 11일에 고급 음성을 쓰고 있으면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "오픈AI 도움말 기준으로 그날 자동으로 라이브(GPT-Live)로 바뀝니다. 영상·화면 공유는 GPT-Live가 지원할 때까지 고급 음성으로 계속 제공된다고 보도됐습니다."}}, {"@type": "Question", "name": "다른 사람이 만든 공개 GPT도 멈추나요?", "acceptedAnswer": {"@type": "Answer", "text": "오픈AI는 맞춤 GPT 전체가 12월 11일에 멈출 예정이라고 안내합니다. 쓰기만 하던 사람은 직접 옮길 수 없고, 만든 사람이 새 플러그인을 공유해야 계속 쓸 수 있습니다."}}, {"@type": "Question", "name": "GPT를 플러그인으로 옮기면 똑같이 작동하나요?", "acceptedAnswer": {"@type": "Answer", "text": "지시문과 자료 파일은 넘어가지만 커스텀 액션·대화 시작 문구·공유 설정은 그대로 넘어가지 않습니다. 오픈AI도 답이 달라질 수 있다며 다시 시험해 보라고 권합니다."}}]}]
+</script>
+<style>
+:root{
+  --bg:#ffffff; --surface:#f8f7fb; --ink:#111111; --ink-soft:#5c5a63; --line:#e9e7ee;
+  --accent:#ece6fd; --on-accent:#3b2a85; --violet:#6a4bd6; --on-violet:#ffffff;
+  --display:"Gowun Dodum","Noto Sans KR",system-ui,sans-serif;
+  --body:"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,-apple-system,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#111111; --surface:#1b1a20; --ink:#f3f2f6; --ink-soft:#a8a5b2; --line:#2c2a33;
+  --accent:#2c2450; --on-accent:#e4dcff; --violet:#9c86f2; --on-violet:#111111; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#111111; --surface:#1b1a20; --ink:#f3f2f6; --ink-soft:#a8a5b2; --line:#2c2a33;
+  --accent:#2c2450; --on-accent:#e4dcff; --violet:#9c86f2; --on-violet:#111111; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16.5px;line-height:1.85;
+  word-break:keep-all;overflow-wrap:break-word;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--violet);outline-offset:3px}
+.wrap{max-width:760px;margin:0 auto}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:22px;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.brand{font-family:var(--display);font-size:20px;text-decoration:none}
+.brand span{color:var(--ink-soft);font-family:var(--body);font-size:13px;margin-left:8px}
+nav .back{font-size:14px;color:var(--ink-soft);text-decoration:none}
+nav .back:hover{color:var(--ink)}
+header{padding-block:48px 28px;display:grid;gap:16px}
+.crumb{font-size:13px;color:var(--violet);font-weight:500}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.3;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,6vw,46px)}
+.dates{font-size:13px;color:var(--ink-soft)}
+.summary{background:var(--accent);color:var(--on-accent);border-radius:16px;padding:22px 24px;margin:8px 0 12px}
+.summary b{display:block;font-size:13px;letter-spacing:.04em;margin-bottom:8px}
+.summary ol{margin:0;padding-left:20px;display:grid;gap:4px;font-size:15.5px;line-height:1.7}
+article h2{font-size:clamp(24px,4vw,30px);margin:56px 0 16px;padding-top:24px;border-top:1.5px solid var(--ink)}
+article h3{font-size:21px;margin:32px 0 10px}
+article p{margin:0 0 14px}
+article ul,article ol{margin:0 0 16px;padding-left:22px}
+article li{margin-bottom:6px}
+.step{display:inline-block;font-family:var(--mono);font-size:12px;color:var(--violet);margin-right:8px;vertical-align:2px}
+pre{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow-x:auto;font-family:var(--mono);font-size:13.5px;line-height:1.7;margin:0 0 18px;white-space:pre-wrap}
+code{font-family:var(--mono);font-size:.9em;background:var(--surface);border:1px solid var(--line);border-radius:5px;padding:1px 6px}
+pre code{background:none;border:0;padding:0;font-size:inherit}
+.tbl{overflow-x:auto;margin:0 0 18px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;border-bottom:1.5px solid var(--ink);font-size:14px}
+td:first-child{font-weight:500}
+.tags td:first-child{font-family:var(--mono);font-size:13px;font-weight:400}
+.note-box{border-left:3px solid var(--violet);background:var(--surface);padding:14px 18px;border-radius:0 12px 12px 0;margin:0 0 18px;font-size:15px;color:var(--ink-soft)}
+.note-box b{color:var(--ink)}
+.check{list-style:none;padding:0}
+.check li{padding:10px 0 10px 30px;border-bottom:1px solid var(--line);position:relative;margin:0}
+.check li::before{content:"";position:absolute;left:2px;top:16px;width:14px;height:14px;border:1.5px solid var(--violet);border-radius:4px}
+.sources{font-size:14px;color:var(--ink-soft)}
+.sources li{margin-bottom:8px}
+.sources a{color:var(--ink)}
+.author{margin-top:64px;border:1.5px solid var(--ink);border-radius:20px;padding:26px;display:grid;gap:12px}
+.author .who{font-family:var(--display);font-size:22px}
+.author p{margin:0;color:var(--ink-soft);font-size:15px;line-height:1.75}
+.author .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.btn{display:inline-block;padding:11px 20px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14.5px;border:1.5px solid var(--ink)}
+.btn.primary{background:var(--violet);border-color:var(--violet);color:var(--on-violet)}
+.more{margin-top:48px}
+.more h2{font-size:22px;border:0;padding:0;margin:0 0 14px}
+.more ul{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.more li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;font-size:15px}
+.more li span{color:var(--ink-soft);font-size:13px;white-space:nowrap}
+footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--ink-soft)}
+.hero{margin:22px 0 8px}
+.hero img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
+.hero figcaption{margin-top:8px;font-size:12.5px;color:var(--ink-soft)}
+</style>
+
+<!--ga:start-->
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','G-MVBF937WLR');
+(function(){function l(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-MVBF937WLR';document.head.appendChild(s);}
+function w(){if('requestIdleCallback' in window){requestIdleCallback(l,{timeout:3000});}else{setTimeout(l,1500);}}
+if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
+</script>
+<!--ga:end-->
+<!--naver:start-->
+<script>
+(function(){function l(){var s=document.createElement('script');s.async=true;s.src='https://wcs.pstatic.net/wcslog.js';
+s.onload=function(){if(!window.wcs_add)window.wcs_add={};wcs_add["wa"]="be82a2662495d8";if(window.wcs){wcs_do();}};document.head.appendChild(s);}
+function w(){if('requestIdleCallback' in window){requestIdleCallback(l,{timeout:3000});}else{setTimeout(l,1500);}}
+if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
+</script>
+<!--naver:end-->
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <a class="brand" href="../">OHARU<span>이수연</span></a>
+  <a class="back" href="../notes.html">← 결 고운 하루 노트</a>
+</nav>
+<main>
+
+<header>
+  <p class="crumb">결 고운 하루 노트 · AI 활용 노하우</p>
+  <h1>12월 11일 챗GPT가 바뀐다, 음성은 GPT-Live로 맞춤 GPT는 플러그인으로</h1>
+  <p class="dates">작성 2026.12.04 · 오픈AI 도움말·릴리스 노트 기준 · 날짜와 기능은 계정·요금제마다 다를 수 있음</p>
+  <div class="summary">
+    <b>핵심 요약</b>
+    <ol>
+      <li>12월 11일(목)에 챗GPT의 고급(Advanced)·표준(Standard) 음성이 끝나고, 그 설정을 쓰던 사람은 자동으로 라이브(GPT-Live)로 바뀝니다. 다만 영상·화면 공유는 GPT-Live가 지원할 때까지 고급 음성으로 계속 돌아갑니다.</li>
+      <li>같은 날 맞춤 GPT(Custom GPT)도 멈추고 GPT 목록에서 빠집니다. 오픈AI는 GPT를 플러그인으로 옮기라고 안내하며, 지시문은 스킬로, 자료 파일은 참고 파일로 넘어갑니다.</li>
+      <li>옮길 수 있는 사람은 GPT를 만든 사람뿐이고, 커스텀 액션·대화 시작 문구·공유 설정은 그대로 넘어가지 않습니다. 자주 쓰는 GPT가 있다면 11일 전에 지시문과 파일을 따로 저장해 두세요.</li>
+    </ol>
+  </div>
+</header>
+
+<article>
+<p>챗GPT에서 12월 11일 하루에 두 가지가 함께 바뀝니다. 하나는 음성 대화, 다른 하나는 내가 만들거나 즐겨 쓰던 맞춤 GPT입니다. 둘 다 "그날 자동으로 바뀌는" 변화라 미리 알고 있으면 당황할 일이 없습니다. 이 노트는 오픈AI 도움말과 릴리스 노트를 기준으로 정리했고, 공식 문서에서 확인하지 못한 내용은 따로 표시했습니다.</p>
+
+<h2>1. 음성: 고급·표준이 끝나고 GPT-Live 하나로</h2>
+<p>오픈AI 도움말 「ChatGPT Voice」에는 고급 음성과 표준 음성이 2026년 12월 11일에 종료되고, 둘 중 하나를 골라 둔 사용자는 그날 자동으로 라이브(Live)로 바뀐다고 적혀 있습니다. 오픈AI는 7월에 GPT-Live를 내놓은 뒤 음성 사용이 거의 두 배가 됐고, 음성 사용자 대부분이 이미 GPT-Live를 쓰고 있어서 하나로 모은다고 설명했습니다.</p>
+<div class="tbl"><table>
+<tr><th>음성 종류</th><th>12월 11일 이후</th></tr>
+<tr><td>라이브(GPT-Live)</td><td>기본 음성으로 남음. 웹 검색·메모리·위젯 결과를 쓰고, 같은 대화에서 글과 이미지도 함께 다룸</td></tr>
+<tr><td>고급(Advanced)</td><td>목록에서 빠짐. 단, 영상·화면 공유는 GPT-Live가 지원할 때까지 고급 음성으로 계속 제공(보도 기준)</td></tr>
+<tr><td>표준(Standard)</td><td>종료. 라이브로 자동 전환</td></tr>
+</table></div>
+<p>지난 고급·표준 음성 대화는 기록에 그대로 남는다고 보도됐습니다. 음성은 설정의 음성(Voice) 메뉴에서 고르고, 목소리와 언어도 같은 곳에서 바꿉니다.</p>
+
+<h3>요금제별 하루 사용 시간</h3>
+<p>오픈AI 릴리스 노트(9월 11일)에 실린 하루 사용 한도는 아래와 같습니다. 10월 15일에 모델이 GPT-Live-1.1로 바뀌었고, 한도는 바뀔 수 있으니 내 계정 화면을 함께 보세요.</p>
+<div class="tbl"><table>
+<tr><th>요금제</th><th>하루 한도(9월 11일 기준)</th></tr>
+<tr><td>고(Go)</td><td>가벼운 모델(mini)로 최대 3시간</td></tr>
+<tr><td>플러스(Plus)</td><td>최대 3시간</td></tr>
+<tr><td>프로(월 100달러)</td><td>최대 15시간</td></tr>
+<tr><td>프로(월 200달러)</td><td>제한 없음</td></tr>
+</table></div>
+<p>무료 요금제는 정해진 양만 쓸 수 있고, 정확한 시간은 공식 문서에 숫자로 나와 있지 않습니다(확인 필요). 같은 노트에 따르면 플러스와 프로는 한도에 닿아도 가벼운 모델로 내려가지 않습니다.</p>
+
+<h3>GPT-Live를 잘 쓰는 법</h3>
+<ul>
+  <li><b>끼어들어도 됩니다</b>: GPT-Live는 말하는 동안에도 듣기 때문에, 답이 길면 중간에 "짧게"라고 말해 끊을 수 있습니다.</li>
+  <li><b>찾아보기를 시키세요</b>: 웹 검색을 쓸 수 있어 "오늘 서울 날씨", "이번 주 공연 일정"처럼 최신 정보를 음성으로 물어볼 수 있습니다.</li>
+  <li><b>사진은 대화창에 올리기</b>: 카메라 영상은 아직 GPT-Live에서 안 되지만, 같은 대화에 사진을 올리고 그 사진을 두고 말로 묻는 것은 됩니다.</li>
+  <li><b>카메라로 보여 주며 묻고 싶다면</b>: 11일 이후에도 휴대폰 앱의 영상·화면 공유는 고급 음성으로 이어진다고 보도됐습니다. 언제까지인지는 발표되지 않았습니다.</li>
+</ul>
+
+<h2>2. 맞춤 GPT: 같은 날 멈추고 플러그인으로</h2>
+<p>오픈AI 도움말 「Custom GPT retirement and migration FAQ」에 따르면 맞춤 GPT는 2026년 12월 11일에 작동을 멈추고 GPT 목록에서 빠질 예정입니다. 이 변화는 모든 챗GPT 요금제에 해당하며, 계정·작업 공간마다 시점이 다를 수 있으니 화면 안 안내를 확인하라고 적혀 있습니다. 대신 오픈AI는 플러그인(Plugin)을 쓰라고 권합니다. 플러그인은 지시문(스킬), 참고 자료, 연결한 앱을 한 묶음으로 담는 방식입니다.</p>
+<div class="tbl"><table>
+<tr><th>GPT에 있던 것</th><th>플러그인으로 옮기면</th></tr>
+<tr><td>지시문(Instructions)</td><td>플러그인 안의 스킬(Skill)이 됨</td></tr>
+<tr><td>지식 파일·템플릿·예시</td><td>참고 파일로 넘어감(옮긴 뒤 꼭 검토)</td></tr>
+<tr><td>연결한 앱</td><td>플러그인의 앱으로 추가됨</td></tr>
+<tr><td>커스텀 액션(Actions)</td><td>넘어가지 않음. 지원되는 커넥터나 MCP 서버로 다시 만들어야 함</td></tr>
+<tr><td>대화 시작 문구·지난 대화</td><td>옮겨지지 않을 수 있음</td></tr>
+<tr><td>공유 설정</td><td>넘어가지 않음. 플러그인은 처음에 비공개로 시작</td></tr>
+</table></div>
+
+<h3>옮기기 전에 알아 둘 것</h3>
+<ul>
+  <li><b>만든 사람만 옮길 수 있습니다.</b> 다른 사람이 만든 GPT를 쓰기만 했다면 직접 옮길 수 없고, 만든 사람이 새 플러그인을 공유해 줘야 합니다.</li>
+  <li><b>게시된 GPT만 옮겨집니다.</b> 초안 상태라면 먼저 게시해야 합니다. 공개(전체 공유)까지 할 필요는 없습니다.</li>
+  <li><b>옮긴 뒤 원래 GPT는 읽기 전용이 됩니다.</b> 11일까지는 쓸 수 있지만 고칠 수 없으니, 수정할 것이 있으면 옮기기 전에 끝내 두세요.</li>
+  <li><b>답이 달라질 수 있습니다.</b> 오픈AI는 옮긴 플러그인이 다르게 답할 수 있다며, 자주 쓰던 질문으로 다시 시험해 보라고 권합니다.</li>
+  <li><b>개인 계정의 버튼 이름과 순서는 공식 문서에 나와 있지 않습니다.</b> 화면 안 안내(배너)를 따르라고만 적혀 있습니다(확인 필요).</li>
+</ul>
+
+<h3>강의·레슨에 GPT를 쓰던 분이라면</h3>
+<p>수업 자료 정리, 연습 문제 만들기처럼 GPT를 수업 도우미로 써 왔다면, 11일 전에 지시문을 글 파일로, 지식 파일을 폴더로 따로 저장해 두는 것이 가장 안전합니다. 옮기기가 잘 안 되더라도 그 두 가지만 있으면 플러그인이나 다른 AI(제미나이 스킬, 클로드 프로젝트)로 다시 만들 수 있습니다. 제미나이 쪽 비슷한 변화는 <a href="gemini-gems-to-skills.html">제미나이 Gems가 스킬로 바뀐다</a> 노트에 정리했습니다.</p>
+
+<h2>12월 11일 전 체크리스트</h2>
+<ul class="check">
+  <li>설정 › 음성에서 지금 어떤 음성을 쓰는지 확인하고, 라이브로 미리 바꿔 익숙해진다</li>
+  <li>영상·화면 공유를 자주 쓴다면 11일 이후에도 되는지 앱에서 직접 확인한다</li>
+  <li>내가 만든 GPT 목록을 열어 계속 쓸 GPT를 고른다</li>
+  <li>GPT 지시문을 글 파일로, 지식 파일을 폴더로 따로 저장해 둔다</li>
+  <li>커스텀 액션을 쓰는 GPT는 커넥터·MCP로 다시 만들 계획을 세운다</li>
+  <li>옮긴 플러그인으로 자주 쓰던 질문을 다시 해 보고, 공유 설정을 새로 맞춘다</li>
+</ul>
+
+<h2>자주 묻는 질문</h2>
+<h3>12월 11일에 고급 음성을 쓰고 있으면 어떻게 되나요?</h3>
+<p>오픈AI 도움말 기준으로 그날 자동으로 라이브(GPT-Live)로 바뀝니다. 영상·화면 공유는 GPT-Live가 지원할 때까지 고급 음성으로 계속 제공된다고 보도됐습니다.</p>
+<h3>다른 사람이 만든 공개 GPT도 멈추나요?</h3>
+<p>오픈AI는 맞춤 GPT 전체가 12월 11일에 멈출 예정이라고 안내합니다. 쓰기만 하던 사람은 직접 옮길 수 없고, 만든 사람이 새 플러그인을 공유해야 계속 쓸 수 있습니다.</p>
+<h3>GPT를 플러그인으로 옮기면 똑같이 작동하나요?</h3>
+<p>지시문과 자료 파일은 넘어가지만 커스텀 액션·대화 시작 문구·공유 설정은 그대로 넘어가지 않습니다. 오픈AI도 답이 달라질 수 있다며 다시 시험해 보라고 권합니다.</p>
+
+<h2>참고 자료</h2>
+<ol class="sources">
+  <li><a href="https://help.openai.com/en/articles/20001274-chatgpt-voice" rel="noopener">OpenAI 도움말, ChatGPT Voice</a> (2026.12.04 확인)</li>
+  <li><a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes" rel="noopener">OpenAI, ChatGPT Release Notes(음성 종료·사용 한도)</a> (2026.12.04 확인)</li>
+  <li><a href="https://help.openai.com/articles/20001519" rel="noopener">OpenAI 도움말, Custom GPT retirement and migration FAQ</a> (2026.12.04 확인)</li>
+  <li><a href="https://www.techrepublic.com/article/news-chatgpt-custom-gpt-retirement-migration/" rel="noopener">TechRepublic, ChatGPT Custom GPT Retirement: How to Migrate Before Dec. 11</a> (2026.10.27)</li>
+  <li><a href="https://magica.com/news/openai-chatgpt-advanced-standard-voice-retirement-december-11" rel="noopener">Magica, Advanced voice kept for video and screen sharing</a> (2026.11)</li>
+</ol>
+<p class="sources">이 노트는 2026년 12월 4일에 오픈AI 도움말과 릴리스 노트를 확인해 정리했습니다. 영상·화면 공유가 고급 음성으로 남는 부분은 보도 기준이며, 날짜와 기능은 요금제·계정·작업 공간마다 다를 수 있습니다.</p>
+</article>
+
+<aside class="author">
+  <p class="label" style="font-size:12px;color:var(--violet);font-weight:500;margin:0">이 노트를 쓴 사람</p>
+  <p class="who">OHARU 이수연</p>
+  <p>헤어 · 메이크업 현장과 강의 12년, 피아노 교육 15년, 예배 반주 30년. 오하루라는 이름으로 직접 작곡 · 연주한 음원을 발표했고, clickply 채널에서는 수노를 활용해 95곡을 작사 · 프로듀싱했습니다. 지금은 한국AI융합연구원 AI 연구원으로 일하며 AI 음악 · 영상 · 뷰티 강의를 합니다.</p>
+  <div class="btns">
+    <a class="btn primary" href="../contact.html">강의 · 레슨 문의하기</a>
+    <a class="btn" href="../classes.html">AI 강의 살펴보기</a>
+    <a class="btn" href="../about.html">오하루 소개</a>
+  </div>
+</aside>
+
+<section class="more">
+  <p style="font-family:var(--display);font-size:22px;margin:0 0 14px">함께 읽을 노트</p>
+  <ul>
+    <li><a href="gemini-gems-to-skills.html">제미나이 Gems가 스킬로 바뀐다, 미리 할 일</a><span>AI 활용 노하우</span></li>
+    <li><a href="chatgpt-gemini-claude.html">챗GPT·제미나이·클로드, 무엇을 쓸까</a><span>AI 활용 노하우</span></li>
+    <li><a href="ai-news-2026-12-1.html">이번 주 AI 소식 5가지 (12월 첫째 주)</a><span>AI 뉴스 브리핑</span></li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <span>© 2026 OHARU · 이수연</span>
+  <a href="../notes.html">결 고운 하루 노트 목록</a>
+</footer>
+</div>
+</body>
+</html>

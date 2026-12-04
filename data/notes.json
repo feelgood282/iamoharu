@@ -11,6 +11,66 @@
   {
    "cat": "AI 뉴스 브리핑",
    "title": "이번 주 AI 소식 5가지",
+   "desc": "2026년 12월 첫째 주, 정부 무료 AI '모두의 AI' 12월 15일 출시, 제미나이 4 라이브 한국 억양 음성, 클로드 애플워치, 챗GPT 음성 변경, 앤트로픽 학습 연기까지 정리합니다.",
+   "sub": "12월 첫째 주",
+   "date": "2026.12.07",
+   "url": "notes/ai-news-2026-12-1.html",
+   "img": "img/note-ai-news-2026-12-1-768.webp?v=1207",
+   "alt": "대표 이미지 준비 중"
+  },
+  {
+   "cat": "AI 활용 노하우",
+   "title": "12월 11일 챗GPT가 바뀐다, 음성과 맞춤 GPT",
+   "desc": "고급·표준 음성이 끝나고 GPT-Live로 모이며, 맞춤 GPT도 같은 날 멈춥니다. 요금제별 음성 시간과 GPT를 플러그인으로 옮기기 전 확인할 것.",
+   "sub": "",
+   "date": "2026.12.07",
+   "url": "notes/chatgpt-dec-11-changes.html",
+   "img": "img/note-chatgpt-dec-11-changes-768.webp?v=1207",
+   "alt": "대표 이미지 준비 중"
+  },
+  {
+   "cat": "AI 음악 만들기",
+   "title": "수노(Suno) 스튜디오 2.0, 만든 곡을 브라우저에서 다듬는 법",
+   "desc": "프리미어 전용 브라우저 작업실의 MIDI·채팅 바, 스템 나누기 크레딧, 내보내기, 에이블턴용 수노 브리지까지 공식 도움말 기준으로 정리합니다.",
+   "sub": "",
+   "date": "2026.12.07",
+   "url": "notes/suno-studio-2.html",
+   "img": "img/note-suno-studio-2-768.webp?v=1207",
+   "alt": "대표 이미지 준비 중"
+  },
+  {
+   "cat": "뷰티 × AI",
+   "title": "AI 염색 시뮬레이션, 미용실 가기 전에 머리색 미리 보는 법",
+   "desc": "화면과 실제 머리색이 다른 이유, 정확하게 쓰는 사진 찍기, 미용실 상담 활용법과 염색 48시간 전 패치 테스트까지 정리합니다.",
+   "sub": "",
+   "date": "2026.12.07",
+   "url": "notes/ai-hair-color-simulation.html",
+   "img": "img/note-ai-hair-color-simulation-768.webp?v=1207",
+   "alt": "대표 이미지 준비 중"
+  },
+  {
+   "cat": "반주 · 피아노 × AI",
+   "title": "송구영신·신년 예배 찬양 반주, 무엇을 준비할까",
+   "desc": "새찬송가 새해 찬송 550~554장, 송년에서 신년으로 넘어가는 반주 흐름, 3/4박자 패턴과 메들리 전조 연결법을 정리합니다.",
+   "sub": "",
+   "date": "2026.12.07",
+   "url": "notes/new-year-worship-accompaniment.html",
+   "img": "img/note-new-year-worship-accompaniment-768.webp?v=1207",
+   "alt": "대표 이미지 준비 중"
+  },
+  {
+   "cat": "AI 시대의 창작과 교육",
+   "title": "2027년 학교 AI 교육은 어떻게 바뀌나",
+   "desc": "초중고 생성형 AI 활용 안내서, AI 중점학교 확대, 2027년 예산의 AI 사업, AI 안경 시험 부정행위 대응까지 정리합니다.",
+   "sub": "",
+   "date": "2026.12.07",
+   "url": "notes/school-ai-education-2027.html",
+   "img": "img/note-school-ai-education-2027-768.webp?v=1207",
+   "alt": "대표 이미지 준비 중"
+  },
+  {
+   "cat": "AI 뉴스 브리핑",
+   "title": "이번 주 AI 소식 5가지",
    "desc": "2026년 11월 넷째 주, 12월 챗GPT·코덱스 사용량 통합, 제미나이 기록 유지·학습 끄기, 클로드 앱 설치, 네이버·카카오 AI 에이전트, 수노 할인까지 정리합니다.",
    "sub": "11월 넷째 주",
    "date": "2026.11.30",
