@@ -29,6 +29,7 @@
 - 2026-12-04 완료: 네이버 애널리틱스 사이트 URL을 https://iamoharu.com으로 수정(발급 ID be82a2662495d8 그대로, 코드 수정 없음), GA 스트림 "홈페이지" URL을 iamoharu.com으로 수정(측정 ID 그대로)
 - 2026-12-04 완료: 위키데이터 Q142024758 공식 웹사이트에 https://iamoharu.com/ 추가(선호 순위, 한국어 한정어). 위키데이터 규칙상 예전 netlify.app 값은 지우지 않고 일반 순위로 남김(덮어쓰기는 저장 거부됨)
 - 2026-12-04 완료: 유튜브 오하루 OHARU 채널 링크 "오하루 홈페이지" → iamoharu.com (게시됨)
+- 2026-12-04: Netlify가 무료 플랜 새 프로젝트에 붙이는 "Powered by Netlify" 배지를 끔(Project configuration > General > Powered by Netlify badge, 배포 불필요). 다시 보이면 이 설정 확인
 - 남은 일(사용자 직접): 네이버 블로그 프로필·소개글, 네이버 인물정보 홈페이지 항목이 있으면 수정(내장 브라우저에서 blog.naver.com 접속 불가). clickply·parisoldpop 채널에 홈페이지 링크가 있으면 함께 수정. 블로그 본문 속 예전 주소 링크는 자동 이동되니 고치지 않아도 됨. 앞으로 새 노트 수집 요청·사이트맵 제출은 iamoharu.com 속성에서
 
 ## 방문자 통계 (2026-11-02 설치)
