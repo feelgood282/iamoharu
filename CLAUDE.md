@@ -1,4 +1,4 @@
-# 결 고운 하루 노트 운영 안내 (iamoharu.netlify.app)
+# 결 고운 하루 노트 운영 안내 (iamoharu.com, 예전 iamoharu.netlify.app)
 
 이 저장소는 오하루(OHARU) 이수연의 홈페이지입니다. main 브랜치에 푸시하면 Netlify가 자동 배포합니다. 빌드 과정 없는 순수 HTML입니다.
 
@@ -19,6 +19,12 @@
     - 11/1(일): AI 뉴스 노트(11월 첫째 주) + 블로그 AI 뉴스 + 2편 5개(제미나이·수노 Styles·AI 헤어·조옮김·음악 교육)
     - 11/8(일): AI 뉴스 노트 + 새 분야 노트 5편 + 블로그 AI 뉴스 + 새 노트 1편 5개
     - 11/8 작업 실제(2026-11-07 밤에 앞당겨 진행): 노트 6편 ai-news-2026-11-1, gemini-plans-2026(화), suno-cover-extend(수, 사용자 선택), ai-virtual-makeup(목, 사용자 선택), christmas-worship-accompaniment(금), youtube-ai-monetization(토). 노트 HTML·OG·NOTES·sitemap·llms·글꼴은 [skip netlify]로 저장, 대표 이미지 6장 받아 넣고 2026-11-07 밤 배포(노트 날짜 2026.11.07). 블로그 6편(1편들)은 2026-11-07 밤 11/9~11/14 09:00 예약 완료. 다음 주(11/17~22) 화~토는 이 노트들의 2편
+
+## 도메인 (2026-12-04 연결)
+- iamoharu.com: 사용자가 카페24에서 구매(아이디 shana282, 2년 등록, 39,950원). Netlify 대표 주소(Primary), www는 자동 이동, iamoharu.netlify.app도 새 주소로 넘어감
+- 카페24 DNS: A 레코드 iamoharu.com → 75.2.60.5, CNAME www → iamoharu.netlify.app. SSL은 Netlify Let's Encrypt 자동(카페24 인증서 사지 않음)
+- 같은 날 모든 페이지·sitemap·robots·llms의 주소를 iamoharu.com으로 교체해 배포. redesign-preview 브랜치 파일은 아직 예전 주소라 실제 반영 때 함께 바꿀 것
+- 서치콘솔·네이버 서치어드바이저·네이버 애널리틱스·GA 스트림·위키데이터 공식 웹사이트는 새 주소로 등록/수정 필요(진행 상황은 아래 현재 상태에 기록)
 
 ## 방문자 통계 (2026-11-02 설치)
 - Google Analytics 4 측정 ID G-MVBF937WLR (속성 iamoharu, 스트림 "홈페이지", 계정 feelgood282). 모든 페이지 머리말에 `<!--ga:start-->…<!--ga:end-->` 블록이 있음

@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /thanks
 
-Sitemap: https://iamoharu.netlify.app/sitemap.xml
+Sitemap: https://iamoharu.com/sitemap.xml
