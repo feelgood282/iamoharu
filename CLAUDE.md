@@ -241,6 +241,7 @@
 | 2026-12-07 09:00 예약 | AI 뉴스 브리핑 | 이번 주 AI 소식 5가지 (12월 첫째 주): 정부 무료 AI '모두의 AI' 12월 15일 출시·제미나이 4 라이브·챗GPT 음성 12월 11일 종료 | ai-news-2026-12-1 | https://blog.naver.com/iamoharu/224504631165 |
 | 2026-12-08 09:00 예약 | AI 활용 노하우 | 12월 11일 챗GPT 변경 1편: 고급·표준 음성 종료와 맞춤 GPT 종료, 바뀌는 것 2가지와 그 전에 해 둘 일 4가지 | chatgpt-dec-11-changes | https://blog.naver.com/iamoharu/224504637844 |
 | 2026-12-09 09:00 예약 | AI 음악 만들기 | 수노(Suno) 스튜디오 사용법 1편: 만든 곡을 브라우저에서 고치는 법, 2.0 새 기능과 채팅으로 시키는 명령 4가지 | suno-studio-2 | https://blog.naver.com/iamoharu/224504641816 |
+| 2026-12-10 09:00 예약 | 뷰티 × AI | AI 염색 시뮬레이션 1편: 염색 어플 색이 실제와 다른 이유 4가지와 어플로 머리색 미리 보는 법 (유캠·로레알) | ai-hair-color-simulation | https://blog.naver.com/iamoharu/224504645253 |
 
 ## 유튜브 쇼츠 연결 (2026-11-05)
 - 오하루 채널(@오하루-oharu, 이름 "오하루 OHARU")에 소개 쇼츠 게시: https://youtube.com/shorts/lJ_KEitS7B0 ("30초로 보는 작곡가 오하루 OHARU")
