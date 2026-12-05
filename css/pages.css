@@ -26,10 +26,6 @@
 .nowcard{display:grid;gap:4px;margin-top:26px;padding:22px 26px;border-radius:16px;border:2.5px solid #9FB394;background:color-mix(in srgb,#9FB394 14%,var(--bg));box-shadow:7px 7px 0 color-mix(in srgb,#9FB394 50%,var(--bg))}
 .nowcard b{-webkit-text-stroke:.016em currentColor;paint-order:stroke fill;font:400 22px/1.35 var(--serif)}
 .nowcard+.nowcard{margin-top:14px}
-.ident{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.7em;row-gap:2px}
-.ident span{white-space:nowrap}
-.ident .pn{color:var(--soft);font-size:.86em;letter-spacing:.03em;-webkit-text-stroke:0}
-.ident .jb{letter-spacing:.06em}
 .nowcard span:last-child{color:var(--soft);font-size:14.5px}
 .vid{margin:0;justify-self:center;width:min(100%,300px)}
 .vid video{width:100%;height:auto;aspect-ratio:9/16;border-radius:150px 150px 14px 14px;background:#000;display:block;outline:1px solid var(--gold);outline-offset:8px}
