@@ -32,11 +32,10 @@ a{color:inherit}
 .star{color:var(--gold)}
 h1,h2,h3{font-family:var(--serif);font-weight:400;-webkit-text-stroke:.016em currentColor;paint-order:stroke fill;margin:0;letter-spacing:-.01em;text-wrap:balance}
 .name,.name *{-webkit-text-stroke:0}
-h2{font-size:clamp(28px,3.6vw,40px);line-height:1.2}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.36}
 h1,h2,h3{word-break:keep-all}
 .ln{display:inline-block;white-space:nowrap}
 @media(min-width:601px){.kp .ln+.ln{margin-left:.6em}}
-h2.kp{line-height:1.36}
 .btn{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:0 24px;background:var(--ink);color:var(--bg);text-decoration:none;font-size:15px;letter-spacing:.04em;border:1px solid var(--ink);transition:background .2s,color .2s}
 .btn:hover,.btn:focus-visible{background:transparent;color:var(--ink)}
 .btn.line{background:transparent;color:var(--ink)}
@@ -97,7 +96,7 @@ section.sec{padding-block:clamp(56px,7vw,96px)}
 .cls:hover{transform:translateY(-4px)}
 .cls.dark{background:#263B2C;color:#F4EDE5}
 .cls.olive{background:#E7E5D8;color:#263B2C}
-.cls h3{font-size:26px;line-height:1.25;margin:10px 0 12px}
+.cls h3{font-size:26px;line-height:1.36;margin:10px 0 12px}
 .cls p{margin:0;font-size:15px;opacity:.85}
 .cls ul{list-style:none;padding:0;margin:18px 0 0;font-size:14px;display:grid;gap:6px}
 .cls li::before{content:"✦ ";color:var(--gold)}
