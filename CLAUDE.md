@@ -262,6 +262,7 @@
 ## 유튜브 쇼츠 연결 (2026-11-05)
 - 오하루 채널(@오하루-oharu, 이름 "오하루 OHARU")에 소개 쇼츠 게시: https://youtube.com/shorts/lJ_KEitS7B0 ("30초로 보는 작곡가 오하루 OHARU")
 - 2026-12-04 새 소개 쇼츠 게시: https://youtube.com/shorts/fbJUjcxl8fM ("뷰티와 음악, 30년 현장이 AI를 만나면 생기는 일", 영상 OHARU-homepage-motion-v2, 30초, 썸네일 글씨 위·사진 아래, 카테고리 인물/블로그). 블로그에 있는 예전 쇼츠 링크는 이 주소로 바꾸고, 다 바꾼 뒤 예전 쇼츠는 일부 공개로 돌리기로 안내함
+- 쇼츠 줄 모양·위치 통일(2026-12-05 사용자 요청): '오하루의 하루' 글 6편 모두 글쓴이 상자 바로 위(참고 자료·사진 안내 문단 다음)에 이모지 없는 글자 링크 한 줄 "뷰티와 음악, 30년 현장이 AI를 만나면 생기는 일" → https://youtube.com/shorts/fbJUjcxl8fM. 영상 카드·링크카드·주소 글자 줄은 쓰지 않음. 앞으로 새 글도 같은 자리·모양
 - 다음 '오하루의 하루' 블로그 글을 쓸 때 글 끝(글쓴이 상자 근처)에 새 쇼츠 링크 https://youtube.com/shorts/fbJUjcxl8fM 한 줄을 넣는다(예전 lJ_KEitS7B0 대신). Aside 발행 패키지에 포함
 - 위키데이터 항목 Q142024758(오하루, 계정 IamOharu). index.html·oharu.html sameAs에 연결됨
 
