@@ -33,7 +33,7 @@ FONTS = [
 # 첫 화면에 바로 필요한 폰트만 미리 불러온다
 PRELOAD = ["gowun-dodum-400"]
 
-# 2026-12-04 새 디자인(index·about·classes·works·notes·contact) 글꼴. <!--fonts2:start--> 블록이 있는 페이지에만 넣는다.
+# 2026-12-04 새 디자인(index·about·notes·contact) 글꼴. <!--fonts2:start--> 블록이 있는 페이지에만 넣는다.
 # 시안에서 사용자가 고른 글꼴 그대로(바꾸지 말 것): 제목 고운바탕, 영문 Cormorant Garamond·Pinyon Script, 사진 문구 Hi Melody
 FONTS2 = [
     ("gowun-batang-400", "gowun-batang", "400Regular/GowunBatang_400Regular.ttf", "Gowun Batang", 400),
