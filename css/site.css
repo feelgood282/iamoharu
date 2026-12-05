@@ -33,6 +33,8 @@ a{color:inherit}
 h1,h2,h3{font-family:var(--serif);font-weight:400;-webkit-text-stroke:.016em currentColor;paint-order:stroke fill;margin:0;letter-spacing:-.01em;text-wrap:balance}
 .name,.name *{-webkit-text-stroke:0}
 h2{font-size:clamp(28px,3.6vw,40px);line-height:1.2}
+h1,h2,h3{word-break:keep-all}
+.ln{display:inline-block;white-space:nowrap}
 .btn{display:inline-flex;align-items:center;gap:12px;min-height:48px;padding:0 24px;background:var(--ink);color:var(--bg);text-decoration:none;font-size:15px;letter-spacing:.04em;border:1px solid var(--ink);transition:background .2s,color .2s}
 .btn:hover,.btn:focus-visible{background:transparent;color:var(--ink)}
 .btn.line{background:transparent;color:var(--ink)}
