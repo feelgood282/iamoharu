@@ -504,3 +504,8 @@ h2.kp,.kp{word-break:keep-all}
 .hm-h .nw{white-space:nowrap}
 .hm-h .mbr{display:none}
 @media (max-width:760px){.hm-h .dt{display:none}.hm-h .mbr{display:inline}}
+/* hero caption: dark green, halo behind both lines (2026-12-07) */
+.arch-cap{isolation:isolate;color:#263B2C!important;-webkit-text-stroke:.6px #263B2C!important;text-shadow:0 1px 1px rgb(255 255 255 / .7)!important}
+.arch-cap .cur{background:#263B2C!important}
+.arch-cap .tx{position:relative;background:none!important;box-shadow:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+.arch-cap .tx::before{content:"";position:absolute;inset:0;z-index:-1;background:rgb(252 248 250 / .38);box-shadow:0 0 20px 18px rgb(252 248 250 / .38);border-radius:40px;backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
