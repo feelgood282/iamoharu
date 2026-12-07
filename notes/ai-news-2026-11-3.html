@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -224,11 +230,11 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
 </ul>
 
 <h2>자주 묻는 질문</h2>
-<h3>제미나이 태스크는 한국에서 무료인가요?</h3>
+<h3 class="q"><span>Q. 제미나이 태스크는 한국에서 무료인가요?</span></h3>
 <p>구글 발표(2026년 11월 17일) 기준으로 한국은 무료 제공 6개국에 들어 있습니다. 만 18세 이상 개인 구글 계정이 필요하고, 전화·결제·문자 같은 일부 기능은 미국부터 시작합니다.</p>
-<h3>챗GPT 스페이스는 플러스에서도 쓸 수 있나요?</h3>
+<h3 class="q"><span>Q. 챗GPT 스페이스는 플러스에서도 쓸 수 있나요?</span></h3>
 <p>오픈AI 릴리스 노트 기준으로 11월 20일부터 만 18세 이상 플러스 사용자에게 전 세계 순차 제공됩니다. 계정마다 열리는 시점은 다를 수 있습니다.</p>
-<h3>라이브 받아쓰기와 음성 모드는 무엇이 다른가요?</h3>
+<h3 class="q"><span>Q. 라이브 받아쓰기와 음성 모드는 무엇이 다른가요?</span></h3>
 <p>라이브 받아쓰기는 내가 말한 내용을 입력창에 글로 바꿔 주는 기능이고, 음성 모드는 챗GPT가 소리로 대답하는 대화 기능입니다.</p>
 
 <h2>참고 자료</h2>

@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -221,6 +227,14 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
   <li>다른 사람 얼굴 사진은 본인 동의 없이 올리지 않는다</li>
   <li>앱을 그만 쓸 때는 계정 삭제까지 해서 사진이 지워지게 한다</li>
 </ul>
+
+<h2>자주 묻는 질문</h2>
+<h3 class="q"><span>Q. 가상 메이크업 앱에서 본 립 색이 실제와 같나요?</span></h3>
+<p>같지 않습니다. 기술 공급사인 퍼펙트도 정확도가 카메라와 조명에 좌우되므로 미리보기는 근사치로 안내하라고 권합니다.</p>
+<h3 class="q"><span>Q. 가상 메이크업 앱은 무료인가요?</span></h3>
+<p>유캠 메이크업·뷰티플러스·스노우 모두 내려받기는 무료이고, 유료 구독은 한국 앱스토어 기준 월 8,000~11,900원대입니다.</p>
+<h3 class="q"><span>Q. 가상 메이크업 앱에 올린 얼굴 사진은 저장되나요?</span></h3>
+<p>기능에 따라 다릅니다. 유캠 메이크업은 서버 처리분을 처리 후 삭제하지만 저장·공유 기능을 쓰면 최대 3년 보관하고, 뷰티플러스는 서버 기록을 최대 21일 보관합니다.</p>
 
 <h2>참고 자료</h2>
 <ol class="sources">

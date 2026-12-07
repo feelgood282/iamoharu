@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -220,11 +226,11 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
 </ul>
 
 <h2>자주 묻는 질문</h2>
-<h3>뮤즈스코어에서 PDF를 바로 열 수 있나요?</h3>
+<h3 class="q"><span>Q. 뮤즈스코어에서 PDF를 바로 열 수 있나요?</span></h3>
 <p>뮤즈스코어 자체가 PDF를 읽는 것은 아니고, PDF 가져오기를 누르면 뮤즈스코어닷컴의 온라인 변환(오디베리스 기반 실험 기능)으로 연결됩니다. 결과는 꼭 원본과 대조해 고쳐야 합니다.</p>
-<h3>무료로 쓸 수 있는 악보 인식 도구가 있나요?</h3>
+<h3 class="q"><span>Q. 무료로 쓸 수 있는 악보 인식 도구가 있나요?</span></h3>
 <p>뮤즈스코어 PDF 가져오기와 오디베리스는 무료입니다. 플레이스코어 2는 앱은 무료지만 주요 기능은 유료 구독이고, 사운드슬라이스의 스캔 기능은 유료 플랜에서 쓸 수 있다고 알려져 있습니다.</p>
-<h3>변환한 악보를 교회 단체방에 올려도 되나요?</h3>
+<h3 class="q"><span>Q. 변환한 악보를 교회 단체방에 올려도 되나요?</span></h3>
 <p>형식을 바꿔도 원래 악보의 저작권은 그대로입니다. 여러 사람에게 나눠 주는 것은 배포에 해당할 수 있어 권리자 허락이 필요한지 먼저 확인해야 합니다.</p>
 
 <h2>참고 자료</h2>

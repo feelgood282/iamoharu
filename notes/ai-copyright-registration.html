@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -223,11 +229,11 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
 </ul>
 
 <h2>자주 묻는 질문</h2>
-<h3>AI로 만든 노래도 저작권 등록이 되나요?</h3>
+<h3 class="q"><span>Q. AI로 만든 노래도 저작권 등록이 되나요?</span></h3>
 <p>AI 결과물 그 자체는 등록할 수 없습니다. 2025년 등록 안내서 기준으로 사람이 쓴 가사나 사람이 고치고 더한 부분처럼 창작적으로 기여한 부분만 등록 대상입니다.</p>
-<h3>지금 저작권 등록할 때 AI 사용을 꼭 적어야 하나요?</h3>
+<h3 class="q"><span>Q. 지금 저작권 등록할 때 AI 사용을 꼭 적어야 하나요?</span></h3>
 <p>2026년 11월 22일 기준으로 표시 의무는 없습니다. 다만 정부가 시행령·시행규칙 개정으로 AI 사용 여부와 활용 부분을 적도록 추진하고 있어, 기록을 미리 남겨 두는 것이 좋습니다.</p>
-<h3>AI 결과물을 내 작품으로 등록하면 어떻게 되나요?</h3>
+<h3 class="q"><span>Q. AI 결과물을 내 작품으로 등록하면 어떻게 되나요?</span></h3>
 <p>안내서는 사람의 기여 없는 AI 결과물을 저작물로 등록하면 허위 등록으로 처벌될 수 있다고 밝힙니다.</p>
 
 <h2>참고 자료</h2>

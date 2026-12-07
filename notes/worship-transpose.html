@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -137,6 +143,7 @@ function w(){if('requestIdleCallback' in window){requestIdleCallback(l,{timeout:
 if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
 </script>
 <!--naver:end-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "조옮김은 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "한 옥타브는 반음 12개이고, 원래 조에서 부를 조까지 몇 반음인지 세어 모든 코드를 같은 만큼 옮깁니다. G코드 곡을 A코드 곡으로 올리면 모든 코드가 2반음씩 올라갑니다."}}, {"@type": "Question", "name": "신디사이저 트랜스포즈는 몇 반음까지 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "기종마다 다릅니다. 매뉴얼 기준으로 야마하 PSR-E583/E483은 -12~+12 반음, 롤랜드 FP-40은 -6~+5 반음입니다. 내 악기 매뉴얼을 꼭 확인하세요."}}, {"@type": "Question", "name": "트랜스포즈 버튼만 써도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "급할 때는 큰 도움이 되지만, 보는 코드와 실제 소리가 어긋나 귀가 헷갈리기 쉽습니다. 자주 쓰는 조는 직접 옮겨 치는 연습을 함께 하고, 곡이 끝나면 트랜스포즈를 0으로 돌려 둡니다(현장 실무 기준)."}}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -221,6 +228,14 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
   <li>찬양팀과 같은 조의 악보·코드표를 나눠 쓴다</li>
   <li>AI가 옮겨 준 코드는 건반으로 쳐 보며 확인했다</li>
 </ul>
+
+<h2>자주 묻는 질문</h2>
+<h3 class="q"><span>Q. 조옮김은 어떻게 계산하나요?</span></h3>
+<p>한 옥타브는 반음 12개이고, 원래 조에서 부를 조까지 몇 반음인지 세어 모든 코드를 같은 만큼 옮깁니다. G코드 곡을 A코드 곡으로 올리면 모든 코드가 2반음씩 올라갑니다.</p>
+<h3 class="q"><span>Q. 신디사이저 트랜스포즈는 몇 반음까지 되나요?</span></h3>
+<p>기종마다 다릅니다. 매뉴얼 기준으로 야마하 PSR-E583/E483은 -12~+12 반음, 롤랜드 FP-40은 -6~+5 반음입니다. 내 악기 매뉴얼을 꼭 확인하세요.</p>
+<h3 class="q"><span>Q. 트랜스포즈 버튼만 써도 되나요?</span></h3>
+<p>급할 때는 큰 도움이 되지만, 보는 코드와 실제 소리가 어긋나 귀가 헷갈리기 쉽습니다. 자주 쓰는 조는 직접 옮겨 치는 연습을 함께 하고, 곡이 끝나면 트랜스포즈를 0으로 돌려 둡니다(현장 실무 기준).</p>
 
 <h2>참고 자료</h2>
 <ol class="sources">

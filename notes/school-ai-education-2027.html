@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -224,11 +230,11 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
 </ul>
 
 <h2>자주 묻는 질문</h2>
-<h3>초중고 생성형 AI 안내서는 언제부터 쓰나요?</h3>
+<h3 class="q"><span>Q. 초중고 생성형 AI 안내서는 언제부터 쓰나요?</span></h3>
 <p>교육부·과기정통부 발표(12월 4일) 기준으로 2027학년도 1학기부터 학교에서 참고하게 됩니다. 학생용과 교사용 두 가지이며, 최종안은 2026년 안에 확정해 배포할 계획입니다.</p>
-<h3>시험장에 AI 안경을 쓰고 가면 어떻게 되나요?</h3>
+<h3 class="q"><span>Q. 시험장에 AI 안경을 쓰고 가면 어떻게 되나요?</span></h3>
 <p>교육부는 시도교육청에 AI 안경 시험실 반입을 금지하고 소지만 해도 부정행위로 볼 수 있다고 안내했습니다(보도 기준). 시험마다 규정이 다르니 응시 전 안내문의 반입 금지 물품을 꼭 확인하세요.</p>
-<h3>대학생 AI 공동구독 지원은 무엇인가요?</h3>
+<h3 class="q"><span>Q. 대학생 AI 공동구독 지원은 무엇인가요?</span></h3>
 <p>2027년 교육부 예산에 200억 원 규모로 새로 들어간 사업으로, 대학생이 유료 AI 서비스를 학업·연구에 쓰도록 구독료를 지원합니다. 대상 서비스와 신청 방법은 아직 발표되지 않았습니다.</p>
 
 <h2>참고 자료</h2>

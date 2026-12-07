@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -137,6 +143,7 @@ function w(){if('requestIdleCallback' in window){requestIdleCallback(l,{timeout:
 if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
 </script>
 <!--naver:end-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "코드를 숫자(도수)로 읽으면 무엇이 좋나요?", "acceptedAnswer": {"@type": "Answer", "text": "조가 바뀌어도 진행 모양이 같아져서 어떤 조의 악보든 빨리 읽힙니다. G장조의 G·C·D와 D장조의 D·G·A는 숫자로 보면 모두 1–4–5입니다."}}, {"@type": "Question", "name": "초보는 어떤 진행부터 익히나요?", "acceptedAnswer": {"@type": "Answer", "text": "I–IV–V–I, I–V–vi–IV, 베이스가 한 음씩 내려가는 진행, ii–V–I, 부속 7화음 다섯 가지를 C장조로 먼저 익힌 뒤 G장조와 D장조로 옮겨 연습하면 좋습니다."}}, {"@type": "Question", "name": "AI가 뽑아 준 코드는 그대로 써도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "자동 인식 코드는 분수 코드나 텐션이 많은 곡에서 틀리기 쉽습니다. 악보와 귀로 한 번 더 확인한 뒤 쓰세요."}}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -231,6 +238,14 @@ C – A7 – Dm – G7 – C        (A7은 Dm의 5도 역할)</code></pre>
   <li>악보에 조에 없는 7화음이 나오면 다음 화음을 예상할 수 있다</li>
   <li>AI가 뽑아 준 코드를 악보와 귀로 다시 확인했다</li>
 </ul>
+
+<h2>자주 묻는 질문</h2>
+<h3 class="q"><span>Q. 코드를 숫자(도수)로 읽으면 무엇이 좋나요?</span></h3>
+<p>조가 바뀌어도 진행 모양이 같아져서 어떤 조의 악보든 빨리 읽힙니다. G장조의 G·C·D와 D장조의 D·G·A는 숫자로 보면 모두 1–4–5입니다.</p>
+<h3 class="q"><span>Q. 초보는 어떤 진행부터 익히나요?</span></h3>
+<p>I–IV–V–I, I–V–vi–IV, 베이스가 한 음씩 내려가는 진행, ii–V–I, 부속 7화음 다섯 가지를 C장조로 먼저 익힌 뒤 G장조와 D장조로 옮겨 연습하면 좋습니다.</p>
+<h3 class="q"><span>Q. AI가 뽑아 준 코드는 그대로 써도 되나요?</span></h3>
+<p>자동 인식 코드는 분수 코드나 텐션이 많은 곡에서 틀리기 쉽습니다. 악보와 귀로 한 번 더 확인한 뒤 쓰세요.</p>
 
 <h2>참고 자료</h2>
 <ol class="sources">

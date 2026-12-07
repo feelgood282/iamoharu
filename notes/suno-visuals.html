@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -218,11 +224,11 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
 </ul>
 
 <h2>자주 묻는 질문</h2>
-<h3>수노 Visuals로 노래 전체 뮤직비디오를 만들 수 있나요?</h3>
+<h3 class="q"><span>Q. 수노 Visuals로 노래 전체 뮤직비디오를 만들 수 있나요?</span></h3>
 <p>클립 하나는 최대 15초입니다. 클립을 늘리고 여러 개를 이어 붙여야 노래 전체를 채울 수 있고, 클립마다 Visuals 크레딧이 듭니다.</p>
-<h3>노래 만들 때 쓰는 크레딧으로 영상도 만들 수 있나요?</h3>
+<h3 class="q"><span>Q. 노래 만들 때 쓰는 크레딧으로 영상도 만들 수 있나요?</span></h3>
 <p>아닙니다. 수노 공식 발표 기준으로 Visuals 크레딧은 노래 크레딧과 따로 사야 합니다. 프로·프리미어 구독자에게는 한동안 체험 크레딧이 주어집니다.</p>
-<h3>내 사진을 올려 영상으로 만들어도 되나요?</h3>
+<h3 class="q"><span>Q. 내 사진을 올려 영상으로 만들어도 되나요?</span></h3>
 <p>직접 만들었거나 쓸 권리가 있는 이미지만 올려야 합니다. 수노는 처음 올릴 때 권리 확인을 받고, 실존 인물·저작권 작품을 흉내 내는 요청은 걸러 냅니다.</p>
 
 <h2>참고 자료</h2>

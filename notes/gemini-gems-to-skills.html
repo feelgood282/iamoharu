@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -137,6 +143,7 @@ function w(){if('requestIdleCallback' in window){requestIdleCallback(l,{timeout:
 if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
 </script>
 <!--naver:end-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "제미나이 Gems는 언제 스킬로 바뀌나요?", "acceptedAnswer": {"@type": "Answer", "text": "구글 도움말 기준으로 개인 구글 계정은 2026년 11월 17일부터 Gems가 읽기 전용이 되고, 12월 17일에 Gems가 사라지면서 남은 Gem은 스킬로 자동 변환됩니다."}}, {"@type": "Question", "name": "스킬은 Gems와 무엇이 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "대화창에 \"/\"를 입력해 불러오거나 질문과 관련이 있을 때 제미나이가 알아서 적용하고, 한 대화에서 여러 스킬을 함께 쓸 수 있습니다."}}, {"@type": "Question", "name": "자동 변환 때 빠지는 파일이 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "100MB를 넘는 파일, 오디오·영상, 예전 오피스 형식(.doc, .xls, .ppt), 압축 파일은 옮겨지지 않습니다. 12월 17일 전에 Gem의 지시문과 파일을 따로 저장해 두는 것이 안전합니다."}}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -223,6 +230,14 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
   <li>자주 쓰는 Gem 하나를 직접 스킬로 만들어 "/"로 불러 보았다</li>
   <li>만든 스킬을 .zip으로 내려받아 백업했다</li>
 </ul>
+
+<h2>자주 묻는 질문</h2>
+<h3 class="q"><span>Q. 제미나이 Gems는 언제 스킬로 바뀌나요?</span></h3>
+<p>구글 도움말 기준으로 개인 구글 계정은 2026년 11월 17일부터 Gems가 읽기 전용이 되고, 12월 17일에 Gems가 사라지면서 남은 Gem은 스킬로 자동 변환됩니다.</p>
+<h3 class="q"><span>Q. 스킬은 Gems와 무엇이 다른가요?</span></h3>
+<p>대화창에 "/"를 입력해 불러오거나 질문과 관련이 있을 때 제미나이가 알아서 적용하고, 한 대화에서 여러 스킬을 함께 쓸 수 있습니다.</p>
+<h3 class="q"><span>Q. 자동 변환 때 빠지는 파일이 있나요?</span></h3>
+<p>100MB를 넘는 파일, 오디오·영상, 예전 오피스 형식(.doc, .xls, .ppt), 압축 파일은 옮겨지지 않습니다. 12월 17일 전에 Gem의 지시문과 파일을 따로 저장해 두는 것이 안전합니다.</p>
 
 <h2>참고 자료</h2>
 <ol class="sources">

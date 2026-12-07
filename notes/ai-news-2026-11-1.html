@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -137,6 +143,7 @@ function w(){if('requestIdleCallback' in window){requestIdleCallback(l,{timeout:
 if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
 </script>
 <!--naver:end-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "챗GPT로 움직이는 GIF를 만들 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "새 이미지 모델 \"이미지 2.6\"이 11월 4일부터 순차 적용되면서 글이나 사진을 움직이는 GIF로 만들 수 있게 됐다고 보도되었습니다. 아직 안 보이면 적용을 기다려야 합니다."}}, {"@type": "Question", "name": "구글 AI 플러스는 11월 13일에 무엇이 바뀌나요?", "acceptedAnswer": {"@type": "Answer", "text": "안내 메일 기준으로 11월 13일부터 제미나이 앱에서 프로 모델을 고를 수 없게 됩니다."}}, {"@type": "Question", "name": "구글 Vids로 AI 영상을 만들 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "AI 프로·울트라 구독자는 제미나이 옴니로 최대 15초 영상을 만들 수 있습니다."}}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -222,6 +229,14 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
   <li>참고 이미지로 사람 사진을 저장할 때는 본인 동의를 받는다</li>
   <li>AI 콘텐츠 페스티벌에 가려면 11월 11일(수) 자정 전에 사전 신청한다</li>
 </ul>
+
+<h2>자주 묻는 질문</h2>
+<h3 class="q"><span>Q. 챗GPT로 움직이는 GIF를 만들 수 있나요?</span></h3>
+<p>새 이미지 모델 "이미지 2.6"이 11월 4일부터 순차 적용되면서 글이나 사진을 움직이는 GIF로 만들 수 있게 됐다고 보도되었습니다. 아직 안 보이면 적용을 기다려야 합니다.</p>
+<h3 class="q"><span>Q. 구글 AI 플러스는 11월 13일에 무엇이 바뀌나요?</span></h3>
+<p>안내 메일 기준으로 11월 13일부터 제미나이 앱에서 프로 모델을 고를 수 없게 됩니다.</p>
+<h3 class="q"><span>Q. 구글 Vids로 AI 영상을 만들 수 있나요?</span></h3>
+<p>AI 프로·울트라 구독자는 제미나이 옴니로 최대 15초 영상을 만들 수 있습니다.</p>
 
 <h2>참고 자료</h2>
 <ol class="sources">

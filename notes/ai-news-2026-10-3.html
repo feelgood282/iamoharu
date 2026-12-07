@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -137,6 +143,7 @@ function w(){if('requestIdleCallback' in window){requestIdleCallback(l,{timeout:
 if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
 </script>
 <!--naver:end-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "수노로 만든 곡이 정말 멜론 3위까지 올랐나요?", "acceptedAnswer": {"@type": "Answer", "text": "머무르의 「꿈꾸던 어른이 되었나요?」가 10월 중순 멜론 톱100 3위에 올랐습니다. 제작진은 가사는 사람이 쓰고 기본 작곡과 보컬은 수노가 맡았다고 밝혔습니다."}}, {"@type": "Question", "name": "그 곡은 저작권료를 받나요?", "acceptedAnswer": {"@type": "Answer", "text": "음저협에 등록되지 못해 일반적인 작사·작곡 저작권료를 받지 못한다고 보도되었습니다. 음저협이 8월에 AI 활용곡 등록 기준을 냈다가 22일 만에 철회했기 때문입니다."}}, {"@type": "Question", "name": "앤트로픽의 공익 기금은 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "앤트로픽이 회사 지분 5%로 공익 기금을 만들겠다고 밝힌 계획입니다. 같은 주에 AI가 리만 가설의 약한 버전을 증명했다는 발표도 나와 수학자들의 검증이 이어지고 있습니다."}}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -197,6 +204,14 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
   <li>AI로 노래를 만들고 있다면 유통사 약관의 AI 표기 항목을 다시 확인했다</li>
   <li>AI가 냈다는 놀라운 결과는 "검증 중"인지 "확인됨"인지부터 구분해 읽는다</li>
 </ul>
+
+<h2>자주 묻는 질문</h2>
+<h3 class="q"><span>Q. 수노로 만든 곡이 정말 멜론 3위까지 올랐나요?</span></h3>
+<p>머무르의 「꿈꾸던 어른이 되었나요?」가 10월 중순 멜론 톱100 3위에 올랐습니다. 제작진은 가사는 사람이 쓰고 기본 작곡과 보컬은 수노가 맡았다고 밝혔습니다.</p>
+<h3 class="q"><span>Q. 그 곡은 저작권료를 받나요?</span></h3>
+<p>음저협에 등록되지 못해 일반적인 작사·작곡 저작권료를 받지 못한다고 보도되었습니다. 음저협이 8월에 AI 활용곡 등록 기준을 냈다가 22일 만에 철회했기 때문입니다.</p>
+<h3 class="q"><span>Q. 앤트로픽의 공익 기금은 무엇인가요?</span></h3>
+<p>앤트로픽이 회사 지분 5%로 공익 기금을 만들겠다고 밝힌 계획입니다. 같은 주에 AI가 리만 가설의 약한 버전을 증명했다는 발표도 나와 수학자들의 검증이 이어지고 있습니다.</p>
 
 <h2>참고 자료</h2>
 <ol class="sources">

@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -137,6 +143,7 @@ function w(){if('requestIdleCallback' in window){requestIdleCallback(l,{timeout:
 if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
 </script>
 <!--naver:end-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "세 서비스 모두 무료로 쓸 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "모두 무료로 시작할 수 있고 웹 검색, 파일 올리기 같은 기본 기능도 쓸 수 있습니다. 차이는 주로 쓸 수 있는 모델과 사용량에서 납니다(2026년 10월 21일 공식 요금 페이지 기준)."}}, {"@type": "Question", "name": "셋 중 무엇을 고르면 좋을까요?", "acceptedAnswer": {"@type": "Answer", "text": "가장 자주 하는 일로 고르세요. 이미지·음성 대화가 많으면 챗GPT, 구글 서비스와 영상·저장공간이 필요하면 제미나이, 긴 문서 읽기와 글·자료 만들기가 많으면 클로드가 공식 기능 구성상 잘 맞습니다."}}, {"@type": "Question", "name": "유료 플랜은 얼마부터인가요?", "acceptedAnswer": {"@type": "Answer", "text": "세 곳 모두 월 20달러 안팎의 기본 유료 플랜이 있고, 챗GPT와 구글은 그보다 싼 보급형 플랜도 있습니다. 하나만 먼저 써 보고 결정하는 편이 좋습니다."}}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -225,6 +232,14 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
   <li>결제는 웹에서 하고, 원화 최종 금액을 확인했다</li>
   <li>개인 정보나 업무 비밀이 담긴 자료를 올리기 전에 서비스의 데이터 설정을 확인했다</li>
 </ul>
+
+<h2>자주 묻는 질문</h2>
+<h3 class="q"><span>Q. 세 서비스 모두 무료로 쓸 수 있나요?</span></h3>
+<p>모두 무료로 시작할 수 있고 웹 검색, 파일 올리기 같은 기본 기능도 쓸 수 있습니다. 차이는 주로 쓸 수 있는 모델과 사용량에서 납니다(2026년 10월 21일 공식 요금 페이지 기준).</p>
+<h3 class="q"><span>Q. 셋 중 무엇을 고르면 좋을까요?</span></h3>
+<p>가장 자주 하는 일로 고르세요. 이미지·음성 대화가 많으면 챗GPT, 구글 서비스와 영상·저장공간이 필요하면 제미나이, 긴 문서 읽기와 글·자료 만들기가 많으면 클로드가 공식 기능 구성상 잘 맞습니다.</p>
+<h3 class="q"><span>Q. 유료 플랜은 얼마부터인가요?</span></h3>
+<p>세 곳 모두 월 20달러 안팎의 기본 유료 플랜이 있고, 챗GPT와 구글은 그보다 싼 보급형 플랜도 있습니다. 하나만 먼저 써 보고 결정하는 편이 좋습니다.</p>
 
 <h2>참고 자료</h2>
 <ol class="sources">

@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -137,6 +143,7 @@ function w(){if('requestIdleCallback' in window){requestIdleCallback(l,{timeout:
 if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
 </script>
 <!--naver:end-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "AI 헤어스타일 시뮬레이션은 어떤 도구로 해 보나요?", "acceptedAnswer": {"@type": "Answer", "text": "유캠 같은 헤어 시뮬레이션 앱, 로레알 프로페셔널 같은 미용 브랜드의 가상 컬러 체험, 챗GPT·제미나이 같은 일반 이미지 AI로 해 볼 수 있습니다."}}, {"@type": "Question", "name": "시뮬레이션 결과대로 머리가 나오나요?", "acceptedAnswer": {"@type": "Answer", "text": "결과는 느낌을 보는 용도입니다. 실제 모질, 숱, 곱슬기, 지금 머리색은 사진 한 장으로 다 재현되지 않아, 특히 탈색이나 어두운 바탕에 하는 염색은 화면과 실제 색이 달라지기 쉽습니다."}}, {"@type": "Question", "name": "얼굴 사진을 올려도 괜찮을까요?", "acceptedAnswer": {"@type": "Answer", "text": "얼굴 사진은 민감한 개인 정보입니다. 서비스마다 사진을 저장하는 기간과 쓰는 범위가 다르니, 올리기 전에 개인정보처리방침과 데이터 설정을 확인하세요."}}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -217,6 +224,14 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
   <li>염색은 지금 바탕색에서 가능한지 먼저 물어봤다</li>
   <li>결과를 "그대로"가 아니라 "느낌"으로 전했다</li>
 </ul>
+
+<h2>자주 묻는 질문</h2>
+<h3 class="q"><span>Q. AI 헤어스타일 시뮬레이션은 어떤 도구로 해 보나요?</span></h3>
+<p>유캠 같은 헤어 시뮬레이션 앱, 로레알 프로페셔널 같은 미용 브랜드의 가상 컬러 체험, 챗GPT·제미나이 같은 일반 이미지 AI로 해 볼 수 있습니다.</p>
+<h3 class="q"><span>Q. 시뮬레이션 결과대로 머리가 나오나요?</span></h3>
+<p>결과는 느낌을 보는 용도입니다. 실제 모질, 숱, 곱슬기, 지금 머리색은 사진 한 장으로 다 재현되지 않아, 특히 탈색이나 어두운 바탕에 하는 염색은 화면과 실제 색이 달라지기 쉽습니다.</p>
+<h3 class="q"><span>Q. 얼굴 사진을 올려도 괜찮을까요?</span></h3>
+<p>얼굴 사진은 민감한 개인 정보입니다. 서비스마다 사진을 저장하는 기간과 쓰는 범위가 다르니, 올리기 전에 개인정보처리방침과 데이터 설정을 확인하세요.</p>
 
 <h2>참고 자료</h2>
 <ol class="sources">

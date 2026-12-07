@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -137,6 +143,7 @@ function w(){if('requestIdleCallback' in window){requestIdleCallback(l,{timeout:
 if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
 </script>
 <!--naver:end-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "챗GPT 잠긴 대화는 대화를 지워 주나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 고른 대화를 목록과 검색에서 숨기고 다시 열 때 PIN이나 기기 인증을 거치게 할 뿐, 계정에는 그대로 남고 보관 기간과 학습 설정도 바뀌지 않습니다."}}, {"@type": "Question", "name": "잠긴 대화는 어떻게 켜나요?", "acceptedAnswer": {"@type": "Answer", "text": "대화의 ••• 메뉴에서 \"Lock chat\"을 누릅니다. Free·Go·Plus·Pro 플랜에 차례로 적용되고, 웹과 모바일·데스크톱 앱에서 쓸 수 있습니다."}}, {"@type": "Question", "name": "스포티파이는 AI 곡을 어떻게 다루나요?", "acceptedAnswer": {"@type": "Answer", "text": "10월 20일 발표에서 올해 AI 저질·스팸 곡 5천만 곡 이상을 추천에서 뺐고, AI 생성 아티스트에는 표시를 붙인다고 밝혔습니다."}}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -219,6 +226,14 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
   <li>구글 퍼스널 인텔리전스를 켰다면 연결한 앱과 개인화 설정을 한 번 점검한다</li>
   <li>제미나이 Gems를 쓰고 있다면 11월 17일 전에 지시문과 파일을 저장한다</li>
 </ul>
+
+<h2>자주 묻는 질문</h2>
+<h3 class="q"><span>Q. 챗GPT 잠긴 대화는 대화를 지워 주나요?</span></h3>
+<p>아닙니다. 고른 대화를 목록과 검색에서 숨기고 다시 열 때 PIN이나 기기 인증을 거치게 할 뿐, 계정에는 그대로 남고 보관 기간과 학습 설정도 바뀌지 않습니다.</p>
+<h3 class="q"><span>Q. 잠긴 대화는 어떻게 켜나요?</span></h3>
+<p>대화의 ••• 메뉴에서 "Lock chat"을 누릅니다. Free·Go·Plus·Pro 플랜에 차례로 적용되고, 웹과 모바일·데스크톱 앱에서 쓸 수 있습니다.</p>
+<h3 class="q"><span>Q. 스포티파이는 AI 곡을 어떻게 다루나요?</span></h3>
+<p>10월 20일 발표에서 올해 AI 저질·스팸 곡 5천만 곡 이상을 추천에서 뺐고, AI 생성 아티스트에는 표시를 붙인다고 밝혔습니다.</p>
 
 <h2>참고 자료</h2>
 <ol class="sources">

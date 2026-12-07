@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -220,6 +226,14 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
   <li>성가대 악보는 인원만큼 정식 악보를 준비하고, 온라인 송출 곡은 라이선스를 확인한다</li>
   <li>신디사이저 음색(피아노·패드·벨)을 미리 저장해 둔다</li>
 </ul>
+
+<h2>자주 묻는 질문</h2>
+<h3 class="q"><span>Q. 고요한 밤은 3/4박자인가요, 6/8박자인가요?</span></h3>
+<p>작곡자 그루버의 원본 친필 악보는 대부분 6/8박자입니다. 교회에서 쓰는 찬송가의 박자는 실물 악보로 확인하는 것이 좋습니다.</p>
+<h3 class="q"><span>Q. 기쁘다 구주 오셨네는 헨델이 작곡했나요?</span></h3>
+<p>hymnary.org는 곡조 ANTIOCH를 헨델의 메시아에서 나온 것으로 표기하고, 편곡자를 로웰 메이슨으로 적습니다.</p>
+<h3 class="q"><span>Q. 찬송가를 복사해 성가대에 나눠줘도 되나요?</span></h3>
+<p>선율이 퍼블릭 도메인이어도 번역 가사·편집본·편곡은 보호될 수 있습니다. 기윤실 자료(2011)는 출판된 성가집 복사를 침해로 보고 인원만큼 정식 악보를 갖추라고 안내합니다.</p>
 
 <h2>참고 자료</h2>
 <ol class="sources">

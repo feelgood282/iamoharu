@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -220,11 +226,11 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
 </ul>
 
 <h2>자주 묻는 질문</h2>
-<h3>챗GPT 무료 사용자도 12월 사용량 통합 대상인가요?</h3>
+<h3 class="q"><span>Q. 챗GPT 무료 사용자도 12월 사용량 통합 대상인가요?</span></h3>
 <p>오픈AI 도움말에 적힌 공유 대상은 플러스·프로·비즈니스 요금제입니다. 무료 요금제에 대한 변경은 이번 도움말에서 확인하지 못했습니다.</p>
-<h3>제미나이에서 학습만 끄면 지난 대화가 지워지나요?</h3>
+<h3 class="q"><span>Q. 제미나이에서 학습만 끄면 지난 대화가 지워지나요?</span></h3>
 <p>구글 발표 기준으로 새 설정은 대화 기록을 그대로 두고 모델 학습에만 쓰이지 않게 하는 것입니다. 기록 자체를 끄는 것과는 다른 설정입니다.</p>
-<h3>클로드 앱 설치는 무료 요금제에서도 되나요?</h3>
+<h3 class="q"><span>Q. 클로드 앱 설치는 무료 요금제에서도 되나요?</span></h3>
 <p>앤트로픽 안내 기준으로 모든 요금제에서 베타로 쓸 수 있습니다. 클로드 데스크톱 앱 6.28899.0 이상이 필요하고, 템플릿 아티팩트는 설치할 수 없습니다.</p>
 
 <h2>참고 자료</h2>

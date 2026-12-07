@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -227,11 +233,11 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
 </ul>
 
 <h2>자주 묻는 질문</h2>
-<h3>제미나이 태스크는 정말 무료인가요?</h3>
+<h3 class="q"><span>Q. 제미나이 태스크는 정말 무료인가요?</span></h3>
 <p>구글 발표(2026년 11월 17일) 기준으로 한국은 무료 제공 국가입니다. 다만 전화·결제·문자 같은 일부 기능은 미국부터 시작합니다.</p>
-<h3>회사 계정으로도 쓸 수 있나요?</h3>
+<h3 class="q"><span>Q. 회사 계정으로도 쓸 수 있나요?</span></h3>
 <p>도움말을 전한 보도 기준으로 개인 구글 계정만 되고 직장·학교 계정은 쓸 수 없습니다. 만 18세 이상이어야 합니다.</p>
-<h3>태스크 버튼이 보이지 않아요.</h3>
+<h3 class="q"><span>Q. 태스크 버튼이 보이지 않아요.</span></h3>
 <p>구글은 순차적으로 제공한다고 밝혔습니다. 앱을 최신 버전으로 바꾸고, 개인 계정인지 확인한 뒤 며칠 뒤 다시 확인해 보세요.</p>
 
 <h2>참고 자료</h2>

@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -239,11 +245,11 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
 </ul>
 
 <h2>자주 묻는 질문</h2>
-<h3>수노 스튜디오는 프로 요금제에서도 쓸 수 있나요?</h3>
+<h3 class="q"><span>Q. 수노 스튜디오는 프로 요금제에서도 쓸 수 있나요?</span></h3>
 <p>수노 도움말 기준으로 스튜디오는 프리미어 요금제 전용입니다. 다만 곡 화면에서 스템을 뽑는 기능 일부(자동 분리, 하나만 뽑기)는 프로 요금제에서도 쓸 수 있습니다.</p>
-<h3>스템을 나누면 크레딧이 얼마나 드나요?</h3>
+<h3 class="q"><span>Q. 스템을 나누면 크레딧이 얼마나 드나요?</span></h3>
 <p>도움말 기준으로 자동 분리는 한 번에 50크레딧, 하나만 뽑기와 고급 분리는 스템당 10크레딧입니다. 스템에서 MIDI를 뽑는 것은 10크레딧입니다.</p>
-<h3>수노 브리지는 윈도우에서도 되나요?</h3>
+<h3 class="q"><span>Q. 수노 브리지는 윈도우에서도 되나요?</span></h3>
 <p>11월 13일 발표 기준으로 지금은 맥용 에이블턴 라이브 12만 지원합니다. 수노는 다른 운영체제와 프로그램을 나중에 늘린다고 밝혔습니다.</p>
 
 <h2>참고 자료</h2>

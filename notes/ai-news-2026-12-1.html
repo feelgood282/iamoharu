@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -225,11 +231,11 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
 </ul>
 
 <h2>자주 묻는 질문</h2>
-<h3>모두의 AI는 언제부터, 얼마에 쓸 수 있나요?</h3>
+<h3 class="q"><span>Q. 모두의 AI는 언제부터, 얼마에 쓸 수 있나요?</span></h3>
 <p>정부 발표 기준으로 2026년 12월 15일(화)에 나오며, 국민 누구나 비용 부담 없이 쓰도록 하는 것이 목표입니다. 무료 사용량과 가입 방법은 출시 때 각 서비스 안내를 확인해야 합니다.</p>
-<h3>제미나이 4 라이브는 따로 설정해야 하나요?</h3>
+<h3 class="q"><span>Q. 제미나이 4 라이브는 따로 설정해야 하나요?</span></h3>
 <p>구글 안내 기준으로 제미나이 앱의 제미나이 라이브에서 바로 쓸 수 있습니다. 한국 억양 음성은 제미나이 음성 선택 메뉴에서 고릅니다.</p>
-<h3>클로드 애플워치는 무료 요금제에서도 되나요?</h3>
+<h3 class="q"><span>Q. 클로드 애플워치는 무료 요금제에서도 되나요?</span></h3>
 <p>앤트로픽 업데이트 기록에는 모든 요금제에서 쓸 수 있다고 적혀 있습니다. 필요한 기기 조건은 공개되지 않아 앱 안내를 확인해야 합니다.</p>
 
 <h2>참고 자료</h2>

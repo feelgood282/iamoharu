@@ -118,6 +118,12 @@ footer{padding-block:48px;display:flex;justify-content:space-between;gap:12px;fl
 .note-box{border-left-color:#B08D57!important}
 .summary{border:1px solid var(--line)}
 /*note-green:end*/
+/*faq-q:start*/
+h3.q span{background:linear-gradient(transparent 58%,#F8EFD6 58%);padding:0 2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.crumb,.step{color:#8A6A3B!important}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root:not([data-theme="light"]) .crumb,:root:not([data-theme="light"]) .step{color:#CDAE78!important}}
+:root[data-theme="dark"] h3.q span{background:linear-gradient(transparent 58%,rgba(205,174,120,.28) 58%)}:root[data-theme="dark"] .crumb,:root[data-theme="dark"] .step{color:#CDAE78!important}
+/*faq-q:end*/
 </style>
 
 <!--ga:start-->
@@ -137,6 +143,7 @@ function w(){if('requestIdleCallback' in window){requestIdleCallback(l,{timeout:
 if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
 </script>
 <!--naver:end-->
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "12월 11일 이후 챗GPT 음성 대화는 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "예전 고급·표준 음성이 종료되고 GPT-Live 기반 라이브 음성 하나로 통일됩니다. 예전 방식을 쓰던 사람은 자동으로 바뀌고, 지난 대화 기록은 그대로 남습니다."}}, {"@type": "Question", "name": "실시간 영상과 화면 공유도 바뀌나요?", "acceptedAnswer": {"@type": "Answer", "text": "오픈AI 도움말 기준으로 GPT-Live가 이 기능을 지원할 때까지는 고급 음성으로 계속 돌아갑니다."}}, {"@type": "Question", "name": "클로드 화이트보드·시트는 누가 쓸 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "모든 유료 요금제에 나왔고, 시트는 베타입니다. 구글 미트 회의에 참여하는 클로드 미팅 베타는 팀·엔터프라이즈 요금제에서 시작했습니다."}}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -231,6 +238,14 @@ if(document.readyState==='complete'){w();}else{addEventListener('load',w);}})();
   <li>어도비 타사 모델로 만든 이미지·영상은 상업적 사용 조건을 따로 확인한다</li>
   <li>AI 안경은 국내 가격과 출시일이 나올 때까지 해외 사전 예약은 서두르지 않는다</li>
 </ul>
+
+<h2>자주 묻는 질문</h2>
+<h3 class="q"><span>Q. 12월 11일 이후 챗GPT 음성 대화는 어떻게 되나요?</span></h3>
+<p>예전 고급·표준 음성이 종료되고 GPT-Live 기반 라이브 음성 하나로 통일됩니다. 예전 방식을 쓰던 사람은 자동으로 바뀌고, 지난 대화 기록은 그대로 남습니다.</p>
+<h3 class="q"><span>Q. 실시간 영상과 화면 공유도 바뀌나요?</span></h3>
+<p>오픈AI 도움말 기준으로 GPT-Live가 이 기능을 지원할 때까지는 고급 음성으로 계속 돌아갑니다.</p>
+<h3 class="q"><span>Q. 클로드 화이트보드·시트는 누가 쓸 수 있나요?</span></h3>
+<p>모든 유료 요금제에 나왔고, 시트는 베타입니다. 구글 미트 회의에 참여하는 클로드 미팅 베타는 팀·엔터프라이즈 요금제에서 시작했습니다.</p>
 
 <h2>참고 자료</h2>
 <ol class="sources">
