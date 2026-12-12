@@ -1,12 +1,8 @@
 from playwright.sync_api import sync_playwright
 import html
 items=[
- ("ai-news-2026-12-1","AI 뉴스 브리핑","이번 주 AI 소식 5가지<br>12월 첫째 주","모두의 AI 출시 → 제미나이 4 라이브 → 챗GPT 음성 변경"),
- ("chatgpt-dec-11-changes","AI 활용 노하우","12월 11일 챗GPT가 바뀐다<br>음성과 맞춤 GPT","GPT-Live 전환 → 맞춤 GPT 종료 → 플러그인으로 옮기기"),
- ("suno-studio-2","AI 음악 만들기","수노 스튜디오 2.0<br>브라우저에서 곡 다듬기","스템 나누기 → 채팅·MIDI → 내보내기"),
- ("ai-hair-color-simulation","뷰티 × AI","AI 염색 시뮬레이션<br>머리색 미리 보는 법","화면과 실제의 차이 → 사진 찍기 → 상담·패치 테스트"),
- ("new-year-worship-accompaniment","반주 · 피아노 × AI","송구영신·신년 예배<br>찬양 반주 준비","새해 찬송 550~554장 → 3/4박자 → 메들리 전조"),
- ("school-ai-education-2027","AI 시대의 창작과 교육","2027년 학교 AI 교육<br>무엇이 바뀌나","AI 활용 안내서 → AI 중점학교 → 시험과 AI 안경"),
+ ("ai-news-2026-12-2","AI 뉴스 브리핑","이번 주 AI 소식 5가지<br>12월 둘째 주","GPT-6.3 아스트라 → 모두의 AI 출시 → 챗GPT 음성 전환"),
+ ("chatgpt-dot-vs-pickle","AI 활용 노하우","챗GPT 닷(dot) 사용법<br>피클과 무엇이 다른가","요금제 조건 → 권한·멈추는 법 → 피클 비교"),
 ]
 waves=''.join(f'<path d="M560 {y} C 700 {y-6}, 840 {y+6}, 980 {y} S 1120 {y-6}, 1200 {y}" stroke="#d8cff5" stroke-width="1.4" fill="none"/>' for y in range(18,640,26))
 with sync_playwright() as p:
