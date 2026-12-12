@@ -290,6 +290,7 @@
 | 2026-12-12 09:00 예약 | AI 시대의 창작과 교육 | 2027년 학교 AI 교육 1편: 초중고 생성형 AI 활용 안내서 배포, AI 중점학교 1,500곳·대학생 AI 공동구독까지 달라지는 3가지 | school-ai-education-2027 | https://blog.naver.com/iamoharu/224504653151 |
 | 2026-12-14 09:00 예약 | AI 뉴스 브리핑 | 이번 주 AI 소식 5가지 (12월 둘째 주): GPT-6.3 아스트라·모두의 AI 출시·챗GPT 음성 (태그 GPT아스트라. 4번 끝에 "다음 주에는 모두의 AI가 실제로 어떻게 나왔는지" 약속 → 12/21 AI 뉴스에서 모두의 AI 출시 결과를 꼭 다룰 것) | ai-news-2026-12-2 | https://blog.naver.com/iamoharu/224513982226 |
 | 2026-12-15 09:00 예약 | AI 활용 노하우 | 챗GPT 닷(dot)이란? Plus로 쓰는 법·할 수 있는 일·멈추는 법, 피클과 무엇이 다를까 (정보 글, 경험담 없음) | chatgpt-dot-vs-pickle | https://blog.naver.com/iamoharu/224513986938 |
+| 2026-12-16 09:00 예약 | AI 음악 만들기 | 수노(Suno) 스템 분리로 보컬·반주 나누는 법 2편: 찬양 MR 만들기, 자동 분리·하나만 뽑기·고급 분리 크레딧 비교 (참고 자료 수노 링크를 suno.com/ko/stem-separation으로 고쳐 예약) | suno-studio-2 | https://blog.naver.com/iamoharu/224513991414 |
 
 ## 유튜브 쇼츠 연결 (2026-11-05)
 - 오하루 채널(@오하루-oharu, 이름 "오하루 OHARU")에 소개 쇼츠 게시: https://youtube.com/shorts/lJ_KEitS7B0 ("30초로 보는 작곡가 오하루 OHARU")
