@@ -292,6 +292,7 @@
 | 2026-12-15 09:00 예약 | AI 활용 노하우 | 챗GPT 닷(dot)이란? Plus로 쓰는 법·할 수 있는 일·멈추는 법, 피클과 무엇이 다를까 (정보 글, 경험담 없음) | chatgpt-dot-vs-pickle | https://blog.naver.com/iamoharu/224513986938 |
 | 2026-12-16 09:00 예약 | AI 음악 만들기 | 수노(Suno) 스템 분리로 보컬·반주 나누는 법 2편: 찬양 MR 만들기, 자동 분리·하나만 뽑기·고급 분리 크레딧 비교 (참고 자료 수노 링크를 suno.com/ko/stem-separation으로 고쳐 예약) | suno-studio-2 | https://blog.naver.com/iamoharu/224513991414 |
 | 2026-12-17 09:00 예약 | 뷰티 × AI | 겨울 염색 색깔 AI로 미리 볼까? 모카 애쉬·오트 브라운·시나몬 코퍼와 미용실 상담 4가지 (AI 염색 2편) | ai-hair-color-simulation | https://blog.naver.com/iamoharu/224513994342 |
+| 2026-12-18 09:00 예약 | 반주 · 피아노 × AI | 송구영신예배 찬송가 반주 2편: 3/4박자 반주 패턴 3가지와 메들리 전조 연결법, AI로 어떻게 연습할까? | new-year-worship-accompaniment | https://blog.naver.com/iamoharu/224513997690 |
 
 ## 유튜브 쇼츠 연결 (2026-11-05)
 - 오하루 채널(@오하루-oharu, 이름 "오하루 OHARU")에 소개 쇼츠 게시: https://youtube.com/shorts/lJ_KEitS7B0 ("30초로 보는 작곡가 오하루 OHARU")
