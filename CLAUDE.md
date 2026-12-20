@@ -300,6 +300,7 @@
 | 2026-12-22 09:00 예약 | AI 활용 노하우 | 모두의 AI·네이버 버드·제미나이 에이전트 비교 1편: 쓰는 곳·가입 조건·할 수 있는 일, 나에게 맞는 AI 비서는? (글 끝 예고: 2편은 세 비서에게 맡길 만한 일과 개인정보 지키는 설정) | korea-ai-agents-compare | https://blog.naver.com/iamoharu/224524016310 |
 | 2026-12-23 09:00 예약 | AI 음악 만들기 | 수노(Suno) v6.1·v6.1-wild 차이 1편: 언제 무엇을 고를까? 가사만 바꾸는 Edit Lyrics와 Spin까지 (글 끝 예고: 2편은 v6.1로 곡 만들 때 지시 넣는 법과 유료 요금제 확인할 점) | suno-v6-1 | https://blog.naver.com/iamoharu/224524027466 |
 | 2026-12-24 09:00 예약 | 뷰티 × AI | 새해 AI 프로필 사진 만들기 1편: 헤어·메이크업 자연스럽게 연출하는 지시법과 AI 비서로 미용실 예약까지, 어떻게 할까? (IMAGE-4 버드 도식 출처를 머니투데이·지디넷코리아로 고쳐 예약. 글 끝 예고: 2편은 얼굴 사진 개인정보 지키는 법과 메이크업 톤 고르는 법) | ai-profile-photo-salon | https://blog.naver.com/iamoharu/224524037240 |
+| 2026-12-25 09:00 예약 | 반주 · 피아노 × AI | 피아노 독학 AI 앱 추천 1편: Skoove·flowkey·Simply Piano 등 5가지, 무료 범위와 고르는 법은? (글 끝 예고: 2편은 앱 연습 루틴 짜는 법과 유료 결제 전 확인할 점) | piano-ai-apps-2027 | https://blog.naver.com/iamoharu/224524044903 |
 
 ## 유튜브 쇼츠 연결 (2026-11-05)
 - 오하루 채널(@오하루-oharu, 이름 "오하루 OHARU")에 소개 쇼츠 게시: https://youtube.com/shorts/lJ_KEitS7B0 ("30초로 보는 작곡가 오하루 OHARU")
