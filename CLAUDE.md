@@ -296,6 +296,7 @@
 | 2026-12-17 09:00 예약 | 뷰티 × AI | 겨울 염색 색깔 AI로 미리 볼까? 모카 애쉬·오트 브라운·시나몬 코퍼와 미용실 상담 4가지 (AI 염색 2편) | ai-hair-color-simulation | https://blog.naver.com/iamoharu/224513994342 |
 | 2026-12-18 09:00 예약 | 반주 · 피아노 × AI | 송구영신예배 찬송가 반주 2편: 3/4박자 반주 패턴 3가지와 메들리 전조 연결법, AI로 어떻게 연습할까? | new-year-worship-accompaniment | https://blog.naver.com/iamoharu/224513997690 |
 | 2026-12-19 09:00 예약 | AI 시대의 창작과 교육 | AI 교과서 2028년 학교 수업에? AI 디지털교과서와 다른 점·AI 중점학교·시험 AI 안경 (학교 AI 교육 2편) | school-ai-education-2027 | https://blog.naver.com/iamoharu/224514001140 |
+| 2026-12-21 09:00 예약 | AI 뉴스 브리핑 | 이번 주 AI 소식 5가지 (12월 셋째 주): 모두의 AI 출시 첫 주·네이버 버드·제미나이 에이전트, 무엇이 달라졌나? (국민체험단 결과를 12/28에 이어 다루기로 약속) | ai-news-2026-12-3 | https://blog.naver.com/iamoharu/224523998823 |
 
 ## 유튜브 쇼츠 연결 (2026-11-05)
 - 오하루 채널(@오하루-oharu, 이름 "오하루 OHARU")에 소개 쇼츠 게시: https://youtube.com/shorts/lJ_KEitS7B0 ("30초로 보는 작곡가 오하루 OHARU")
