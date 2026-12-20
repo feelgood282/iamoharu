@@ -495,6 +495,8 @@ related=[['ai-copyright-registration','AI로 만든 노래·그림 저작권 등
 card_title='AI 기본법 시행 1년, 창작자에게 무엇이 바뀌나'))
 
 for n in notes:
+    A=json.load(open('/home/claude/iamoharu/tools/notesrc/alts1221.json'))
+    if n['slug'] in A: n['img_alt'],n['img_caption']=A[n['slug']]; n['img_v']='1221'
     card = {k: n.pop(k) for k in ['card_title'] if k in n}
     sub = n.pop('sub', '')
     json.dump(n, open(f"/home/claude/iamoharu/tools/notesrc/{n['slug']}.json", 'w'), ensure_ascii=False, indent=1)
