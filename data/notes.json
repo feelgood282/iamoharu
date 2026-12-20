@@ -11,6 +11,66 @@
   {
    "cat": "AI 뉴스 브리핑",
    "title": "이번 주 AI 소식 5가지",
+   "desc": "2026년 12월 셋째 주, 정부 무료 AI '모두의 AI' 출시 첫 주, 네이버 AI 비서 버드, 제미나이 에이전트 한국 무료 출시, 수노 v6.1, 국내 AI 비서 경쟁까지 정리합니다.",
+   "sub": "12월 셋째 주",
+   "date": "2026.12.21",
+   "url": "notes/ai-news-2026-12-3.html",
+   "img": "img/note-ai-news-2026-12-3-768.webp?v=1221",
+   "alt": ""
+  },
+  {
+   "cat": "AI 활용 노하우",
+   "title": "모두의 AI·네이버 버드·제미나이 에이전트, 무엇이 다른가",
+   "desc": "12월 셋째 주에 나온 AI 비서 세 가지, 정부 무료 모두의 AI(모두아이), 네이버 버드, 구글 제미나이 에이전트의 쓰는 곳·조건·할 수 있는 일을 공식 발표 기준으로 비교합니다.",
+   "sub": "",
+   "date": "2026.12.21",
+   "url": "notes/korea-ai-agents-compare.html",
+   "img": "img/note-korea-ai-agents-compare-768.webp?v=1221",
+   "alt": ""
+  },
+  {
+   "cat": "AI 음악 만들기",
+   "title": "수노 v6.1과 v6.1-wild, 무엇이 달라졌나",
+   "desc": "2026년 12월 14일 나온 수노 v6.1과 v6.1-wild의 차이, 함께 나온 가사만 바꾸는 Edit Lyrics와 모바일 Spin 기능을 수노 릴리스 노트 기준으로 정리합니다.",
+   "sub": "",
+   "date": "2026.12.21",
+   "url": "notes/suno-v6-1.html",
+   "img": "img/note-suno-v6-1-768.webp?v=1221",
+   "alt": ""
+  },
+  {
+   "cat": "뷰티 × AI",
+   "title": "새해 AI 프로필 사진 연출과 AI 비서로 미용실 예약하기",
+   "desc": "새해 AI 프로필 사진을 챗GPT·제미나이로 만들 때 헤어·메이크업을 자연스럽게 연출하는 법, 공개 전 확인할 점, 네이버 버드로 미용실을 예약하는 흐름을 정리합니다.",
+   "sub": "",
+   "date": "2026.12.21",
+   "url": "notes/ai-profile-photo-salon.html",
+   "img": "img/note-ai-profile-photo-salon-768.webp?v=1221",
+   "alt": ""
+  },
+  {
+   "cat": "반주 · 피아노 × AI",
+   "title": "새해 피아노 독학, AI 앱 5가지 어떻게 고를까",
+   "desc": "새해 피아노 독학에 쓰는 AI 앱 Skoove, flowkey, Simply Piano, 마이뮤직파이브, 피아노키위즈의 연주 인식 방식과 무료 범위, 반주를 배우려는 사람이 앱만으로 부족한 점을 정리합니다.",
+   "sub": "",
+   "date": "2026.12.21",
+   "url": "notes/piano-ai-apps-2027.html",
+   "img": "img/note-piano-ai-apps-2027-768.webp?v=1221",
+   "alt": ""
+  },
+  {
+   "cat": "AI 시대의 창작과 교육",
+   "title": "AI 기본법 시행 1년, 창작자에게 무엇이 바뀌나",
+   "desc": "2027년 1월 22일로 시행 1년을 맞는 AI 기본법의 생성물 표시 의무, 개인 창작자 적용 여부, 계도기간 연장 논의, 12월 공청회에서 나온 개정 방향을 정리합니다.",
+   "sub": "",
+   "date": "2026.12.21",
+   "url": "notes/ai-basic-act-one-year.html",
+   "img": "img/note-ai-basic-act-one-year-768.webp?v=1221",
+   "alt": ""
+  },
+  {
+   "cat": "AI 뉴스 브리핑",
+   "title": "이번 주 AI 소식 5가지",
    "desc": "2026년 12월 둘째 주, 챗GPT 새 대표 모델 GPT-6.3 아스트라, 정부 무료 AI '모두의 AI' 12월 15일 출시, 챗GPT 음성 GPT-Live 전환, 제미나이 에이전트, 앱스토어 결산까지 정리합니다.",
    "sub": "12월 둘째 주",
    "date": "2026.12.14",
