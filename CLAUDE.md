@@ -310,6 +310,7 @@
 | 2026-12-29 09:00 예약 | AI 활용 노하우 | AI 비서에게 무엇을 맡길까? 모두의 AI·네이버 버드·제미나이 에이전트 2편: 맡길 만한 일과 개인정보 지키는 설정 (주제 IT·컴퓨터, 참고 자료 노트 이름을 실제 제목으로 고쳐 예약) | korea-ai-agents-compare | https://blog.naver.com/iamoharu/224532914870 |
 | 2026-12-30 09:00 예약 | AI 음악 만들기 | 수노(Suno) 프롬프트 잘 쓰는 법 2편: v6.1 Styles·Lyrics 칸 나누기와 Pro·Premier 차이는? (주제 IT·컴퓨터, 함께 읽기 2번째 줄을 실제 제목으로 고쳐 예약) | suno-v6-1 | https://blog.naver.com/iamoharu/224532925483 |
 | 2026-12-31 09:00 예약 | 뷰티 × AI | AI 프로필 사진 2편: 얼굴 사진 올려도 괜찮을까? 챗GPT·제미나이 학습 설정과 웜톤·쿨톤 메이크업 톤 고르는 법 (주제 패션·미용, 함께 읽기 2번째 줄을 퍼스널컬러 2편 실제 제목으로 고쳐 예약) | ai-profile-photo-salon | https://blog.naver.com/iamoharu/224532944380 |
+| 2027-01-01 09:00 예약 | 반주 · 피아노 × AI | 피아노 독학 앱 2편: 하루 15분 연습 루틴은 어떻게 짤까? 무료 체험 해지 시점과 결제 전 확인할 점까지 (주제 음악) | piano-ai-apps-2027 | https://blog.naver.com/iamoharu/224532953158 |
 
 ## 유튜브 쇼츠 연결 (2026-11-05)
 - 오하루 채널(@오하루-oharu, 이름 "오하루 OHARU")에 소개 쇼츠 게시: https://youtube.com/shorts/lJ_KEitS7B0 ("30초로 보는 작곡가 오하루 OHARU")
