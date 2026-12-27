@@ -1,12 +1,7 @@
 from playwright.sync_api import sync_playwright
 import html
 items=[
- ("ai-news-2026-12-3","AI 뉴스 브리핑","이번 주 AI 소식 5가지<br>12월 셋째 주","모두의 AI 출시 → 네이버 버드 → 제미나이 에이전트 → 수노 v6.1"),
- ("korea-ai-agents-compare","AI 활용 노하우","모두의 AI · 네이버 버드 ·<br>제미나이 에이전트 비교","쓰는 곳 → 가입 조건 → 할 수 있는 일 → 고르는 법"),
- ("suno-v6-1","AI 음악 만들기","수노 v6.1과 v6.1-wild,<br>무엇이 달라졌나","v6.1 개선점 → wild 차이 → Edit Lyrics → Spin"),
- ("ai-profile-photo-salon","뷰티 × AI","새해 AI 프로필 사진 연출과<br>AI 비서로 미용실 예약","원본 사진 → 헤어·메이크업 지시 → 공개 전 확인 → 예약"),
- ("piano-ai-apps-2027","반주 · 피아노 × AI","새해 피아노 독학,<br>AI 앱 5가지 고르는 법","연주 인식 → 앱 비교 → 고르는 기준 → 반주 연습"),
- ("ai-basic-act-one-year","AI 시대의 창작과 교육","AI 기본법 시행 1년,<br>창작자에게 무엇이 바뀌나","표시 의무 → 개인 창작자 → 계도기간 → 개정 방향"),
+ ("ai-news-2026-12-4","AI 뉴스 브리핑","이번 주 AI 소식 5가지<br>12월 넷째 주","모두의 AI 개선 → 클로드 5.6 → 챗GPT 영상 음성 → AI 방문 결산"),
 ]
 waves=''.join(f'<path d="M560 {y} C 700 {y-6}, 840 {y+6}, 980 {y} S 1120 {y-6}, 1200 {y}" stroke="#d8cff5" stroke-width="1.4" fill="none"/>' for y in range(18,640,26))
 with sync_playwright() as p:
